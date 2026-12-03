@@ -1,130 +1,130 @@
 {
  "regime": "neutral",
- "generated_at": "2026-12-02T15:39:24",
+ "generated_at": "2026-12-03T16:23:46",
  "gainers": [
   {
-   "id": "MRNA",
-   "name": "MRNA",
-   "price": 257.42,
-   "chg": 7.92,
-   "vr": 1.0,
-   "value": 8.7
+   "id": "PANW",
+   "name": "PANW",
+   "price": 469.1,
+   "chg": 17.99,
+   "vr": 2.4,
+   "value": 42.2
   },
   {
-   "id": "CRL",
-   "name": "CRL",
-   "price": 360.25,
-   "chg": 4.48,
-   "vr": 0.6,
-   "value": 0.7
+   "id": "OKTA",
+   "name": "OKTA",
+   "price": 242.1,
+   "chg": 17.36,
+   "vr": 1.1,
+   "value": 6.3
   },
   {
-   "id": "PWR",
-   "name": "PWR",
-   "price": 681.18,
-   "chg": 4.41,
-   "vr": 0.9,
-   "value": 3.4
+   "id": "FFIV",
+   "name": "FFIV",
+   "price": 390.9,
+   "chg": 17.29,
+   "vr": 3.3,
+   "value": 4.8
   },
   {
-   "id": "IQV",
-   "name": "IQV",
-   "price": 263.09,
-   "chg": 4.24,
-   "vr": 0.5,
-   "value": 0.7
+   "id": "BIIB",
+   "name": "BIIB",
+   "price": 299.75,
+   "chg": 17.28,
+   "vr": 4.9,
+   "value": 7.3
   },
   {
-   "id": "HUM",
-   "name": "HUM",
-   "price": 426.11,
-   "chg": 3.77,
-   "vr": 0.3,
-   "value": 0.9
+   "id": "CRWD",
+   "name": "CRWD",
+   "price": 271.9,
+   "chg": 16.71,
+   "vr": 2.0,
+   "value": 29.4
   }
  ],
  "losers": [
   {
-   "id": "SNDK",
-   "name": "SNDK",
-   "price": 87.15,
-   "chg": -7.68,
-   "vr": 1.3,
-   "value": 39.0
+   "id": "HRL",
+   "name": "HRL",
+   "price": 18.87,
+   "chg": -15.0,
+   "vr": 4.5,
+   "value": 1.9
   },
   {
-   "id": "NTAP",
-   "name": "NTAP",
-   "price": 169.1,
-   "chg": -5.92,
-   "vr": 1.5,
-   "value": 1.7
+   "id": "DXCM",
+   "name": "DXCM",
+   "price": 73.8,
+   "chg": -12.99,
+   "vr": 4.2,
+   "value": 5.3
   },
   {
-   "id": "INTC",
-   "name": "INTC",
-   "price": 59.19,
-   "chg": -5.36,
-   "vr": 0.7,
-   "value": 18.6
+   "id": "ARE",
+   "name": "ARE",
+   "price": 38.94,
+   "chg": -11.4,
+   "vr": 2.3,
+   "value": 0.8
   },
   {
-   "id": "MCHP",
-   "name": "MCHP",
-   "price": 61.56,
-   "chg": -4.44,
-   "vr": 0.3,
-   "value": 1.1
+   "id": "CRM",
+   "name": "CRM",
+   "price": 175.4,
+   "chg": -9.82,
+   "vr": 3.8,
+   "value": 21.7
   },
   {
-   "id": "LRCX",
-   "name": "LRCX",
-   "price": 197.96,
-   "chg": -4.43,
-   "vr": 0.5,
-   "value": 4.5
+   "id": "F",
+   "name": "F",
+   "price": 11.21,
+   "chg": -9.02,
+   "vr": 1.1,
+   "value": 2.6
   }
  ],
  "volume": [
   {
+   "id": "BIIB",
+   "name": "BIIB",
+   "price": 299.75,
+   "chg": 17.28,
+   "vr": 4.9,
+   "value": 7.3
+  },
+  {
+   "id": "HRL",
+   "name": "HRL",
+   "price": 18.87,
+   "chg": -15.0,
+   "vr": 4.5,
+   "value": 1.9
+  },
+  {
+   "id": "DXCM",
+   "name": "DXCM",
+   "price": 73.8,
+   "chg": -12.99,
+   "vr": 4.2,
+   "value": 5.3
+  },
+  {
    "id": "QQQ",
    "name": "Invesco Nasdaq 100",
-   "price": 663.94,
-   "chg": -0.91,
-   "vr": 3.1,
-   "value": 416.2
+   "price": 673.02,
+   "chg": 0.45,
+   "vr": 4.1,
+   "value": 760.7
   },
   {
-   "id": "NVDA",
-   "name": "NVDA",
-   "price": 150.79,
-   "chg": -3.75,
-   "vr": 2.7,
-   "value": 496.7
-  },
-  {
-   "id": "CVNA",
-   "name": "CVNA",
-   "price": 73.74,
-   "chg": 1.1,
-   "vr": 2.1,
-   "value": 4.8
-  },
-  {
-   "id": "PCG",
-   "name": "PCG",
-   "price": 14.57,
-   "chg": 1.0,
-   "vr": 2.1,
-   "value": 2.4
-  },
-  {
-   "id": "NFLX",
-   "name": "NFLX",
-   "price": 59.96,
-   "chg": -1.74,
-   "vr": 1.9,
-   "value": 14.2
+   "id": "CRM",
+   "name": "CRM",
+   "price": 175.4,
+   "chg": -9.82,
+   "vr": 3.8,
+   "value": 21.7
   }
  ],
  "industries": [],
