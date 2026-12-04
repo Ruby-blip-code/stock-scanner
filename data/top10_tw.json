@@ -1,21 +1,21 @@
 {
  "market": "tw",
  "regime": "neutral",
- "generated_at": "2026-12-03T04:07:30",
+ "generated_at": "2026-12-04T05:29:31",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
   {
-   "id": "6108",
-   "name": "競國",
+   "id": "2355",
+   "name": "敬鵬",
    "category": "個股-電子工業",
    "is_etf": false,
-   "score": 92.0,
-   "price": 38.85,
-   "position": 91.1,
-   "reason": "多頭排列、RSI 58.7、量增2.0倍、基本面強",
+   "score": 94.0,
+   "price": 73.7,
+   "position": 98.1,
+   "reason": "多頭排列、RSI 67.1、量增2.49倍、基本面強",
    "factors": {
     "trend": 100,
-    "momentum": 90,
+    "momentum": 100,
     "volume": 100,
     "volatility": 40,
     "rel_strength": 100.0,
@@ -24,90 +24,128 @@
    "rank": 1
   },
   {
-   "id": "2468",
-   "name": "華經",
+   "id": "2471",
+   "name": "資通",
    "category": "個股-資訊服務業",
    "is_etf": false,
-   "score": 84.0,
-   "price": 75.7,
-   "position": 93.3,
-   "reason": "多頭排列、RSI 62.9、基本面強",
+   "score": 82.0,
+   "price": 86.6,
+   "position": 99.7,
+   "reason": "多頭排列、RSI 72.9、量增1.94倍、基本面強",
    "factors": {
     "trend": 100,
-    "momentum": 90,
-    "volume": 60,
+    "momentum": 65,
+    "volume": 100,
     "volatility": 40,
     "rel_strength": 100.0,
-    "fundamental": 90.0
+    "fundamental": 75.0
    },
    "rank": 2
+  },
+  {
+   "id": "2484",
+   "name": "希華",
+   "category": "個股-電子工業",
+   "is_etf": false,
+   "score": 81.7,
+   "price": 61.7,
+   "position": 33.0,
+   "reason": "站上20MA、RSI 53.4、量增1.81倍、基本面強",
+   "factors": {
+    "trend": 50,
+    "momentum": 100,
+    "volume": 100,
+    "volatility": 100,
+    "rel_strength": 42.3,
+    "fundamental": 100.0
+   },
+   "rank": 3
   },
   {
    "id": "6213",
    "name": "聯茂",
    "category": "個股-電子工業",
    "is_etf": false,
-   "score": 81.4,
-   "price": 567.0,
-   "position": 52.4,
-   "reason": "站上20MA、RSI 55.8、量增1.97倍、基本面強",
+   "score": 81.5,
+   "price": 591.0,
+   "position": 53.5,
+   "reason": "站上20MA、RSI 57.9、量增2.76倍、基本面強",
    "factors": {
     "trend": 50,
     "momentum": 100,
     "volume": 100,
     "volatility": 40,
-    "rel_strength": 99.1,
-    "fundamental": 100.0
-   },
-   "rank": 3
-  },
-  {
-   "id": "2316",
-   "name": "楠梓電",
-   "category": "個股-電子工業",
-   "is_etf": false,
-   "score": 75.7,
-   "price": 134.5,
-   "position": 25.6,
-   "reason": "站上20MA、RSI 56.6、量增2.06倍、基本面強",
-   "factors": {
-    "trend": 50,
-    "momentum": 100,
-    "volume": 100,
-    "volatility": 40,
-    "rel_strength": 42.0,
+    "rel_strength": 100.0,
     "fundamental": 100.0
    },
    "rank": 4
   },
   {
-   "id": "1711",
-   "name": "永光",
-   "category": "個股-化學工業",
+   "id": "2367",
+   "name": "燿華",
+   "category": "個股-電子工業",
    "is_etf": false,
-   "score": 74.1,
-   "price": 33.9,
-   "position": 16.8,
-   "reason": "站上20MA、RSI 50.9、量增1.81倍、基本面強",
+   "score": 77.0,
+   "price": 42.8,
+   "position": 21.3,
+   "reason": "站上20MA、RSI 57.5、量增2.56倍、基本面強",
    "factors": {
     "trend": 50,
     "momentum": 100,
     "volume": 100,
     "volatility": 40,
-    "rel_strength": 26.2,
-    "fundamental": 100.0
+    "rel_strength": 75.2,
+    "fundamental": 90.0
    },
    "rank": 5
   },
   {
-   "id": "6782",
-   "name": "視陽",
-   "category": "個股-化學生技醫療",
+   "id": "1476",
+   "name": "儒鴻",
+   "category": "個股-紡織纖維",
+   "is_etf": false,
+   "score": 76.5,
+   "price": 375.5,
+   "position": 74.1,
+   "reason": "多頭排列、RSI 59.9、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 30,
+    "volatility": 40,
+    "rel_strength": 100.0,
+    "fundamental": 75.0
+   },
+   "rank": 6
+  },
+  {
+   "id": "4576",
+   "name": "大銀微系統",
+   "category": "個股-電機機械",
+   "is_etf": false,
+   "score": 76.3,
+   "price": 236.5,
+   "position": 61.6,
+   "reason": "站上20MA、RSI 64.1、量增6.09倍、基本面強",
+   "factors": {
+    "trend": 50,
+    "momentum": 100,
+    "volume": 40,
+    "volatility": 100,
+    "rel_strength": 78.2,
+    "fundamental": 100.0
+   },
+   "rank": 7
+  },
+  {
+   "id": "6957",
+   "name": "裕慶-KY",
+   "category": "個股-其他",
    "is_etf": false,
    "score": 73.5,
-   "price": 314.0,
-   "position": 95.7,
-   "reason": "多頭排列、RSI 63.9",
+   "price": 446.0,
+   "position": 83.3,
+   "reason": "多頭排列、RSI 56.3",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -116,62 +154,24 @@
     "rel_strength": 100.0,
     "fundamental": 50.0
    },
-   "rank": 6
-  },
-  {
-   "id": "2301",
-   "name": "光寶科",
-   "category": "個股-電子工業",
-   "is_etf": false,
-   "score": 73.0,
-   "price": 230.0,
-   "position": 33.2,
-   "reason": "站上20MA、RSI 53.9、量增2.01倍、基本面強",
-   "factors": {
-    "trend": 50,
-    "momentum": 100,
-    "volume": 100,
-    "volatility": 40,
-    "rel_strength": 14.5,
-    "fundamental": 100.0
-   },
-   "rank": 7
-  },
-  {
-   "id": "3167",
-   "name": "大量",
-   "category": "個股-電機機械",
-   "is_etf": false,
-   "score": 73.0,
-   "price": 738.0,
-   "position": 25.4,
-   "reason": "站上20MA、RSI 51.1、基本面強",
-   "factors": {
-    "trend": 50,
-    "momentum": 100,
-    "volume": 60,
-    "volatility": 40,
-    "rel_strength": 75.0,
-    "fundamental": 100.0
-   },
    "rank": 8
   },
   {
-   "id": "3023",
-   "name": "信邦",
-   "category": "個股-電子工業",
-   "is_etf": false,
-   "score": 71.0,
-   "price": 283.0,
-   "position": 39.4,
-   "reason": "站上20MA、RSI 56.1、基本面強",
+   "id": "00919",
+   "name": "群益台灣精選高息",
+   "category": "高股息型 ETF",
+   "is_etf": true,
+   "score": 40.7,
+   "price": 28.06,
+   "position": 30.5,
+   "reason": "RSI 38.3、量增1.65倍",
    "factors": {
-    "trend": 50,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 39.9,
-    "fundamental": 100.0
+    "trend": 0,
+    "momentum": 20,
+    "volume": 100,
+    "volatility": 40,
+    "rel_strength": 38.0,
+    "fundamental": 69.5
    },
    "rank": 9
   },
@@ -180,17 +180,17 @@
    "name": "元大高股息",
    "category": "高股息型 ETF",
    "is_etf": true,
-   "score": 40.3,
-   "price": 48.88,
-   "position": 29.3,
-   "reason": "RSI 46.0、基本面強",
+   "score": 40.4,
+   "price": 48.2,
+   "position": 27.2,
+   "reason": "RSI 44.0、基本面強",
    "factors": {
     "trend": 0,
     "momentum": 65,
     "volume": 30,
     "volatility": 40,
-    "rel_strength": 46.5,
-    "fundamental": 70.7
+    "rel_strength": 43.3,
+    "fundamental": 72.8
    },
    "rank": 10
   }
