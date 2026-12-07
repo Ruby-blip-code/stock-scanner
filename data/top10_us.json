@@ -1,122 +1,46 @@
 {
  "market": "us",
  "regime": "neutral",
- "generated_at": "2026-12-04T21:53:56",
+ "generated_at": "2026-12-07T15:50:42",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
   {
-   "id": "EW",
-   "name": "EW",
+   "id": "APP",
+   "name": "APP",
    "category": "個股-",
    "is_etf": false,
-   "score": 93.0,
-   "price": 107.69000244140625,
-   "position": 99.0,
-   "reason": "多頭排列、RSI 66.9、量增1.83倍、基本面強",
+   "score": 89.5,
+   "price": 407.55499267578125,
+   "position": 47.3,
+   "reason": "多頭排列、RSI 61.0、基本面強",
    "factors": {
     "trend": 100,
-    "momentum": 90,
-    "volume": 100,
+    "momentum": 100,
+    "volume": 30,
     "volatility": 100,
     "rel_strength": 100.0,
-    "fundamental": 75.0
+    "fundamental": 100.0
    },
    "rank": 1
-  },
-  {
-   "id": "WAT",
-   "name": "WAT",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 92.0,
-   "price": 486.3949890136719,
-   "position": 99.2,
-   "reason": "多頭排列、RSI 61.9、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 60,
-    "volatility": 100,
-    "rel_strength": 100.0,
-    "fundamental": 90.0
-   },
-   "rank": 2
-  },
-  {
-   "id": "D",
-   "name": "D",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 91.1,
-   "price": 69.1500015258789,
-   "position": 78.7,
-   "reason": "多頭排列、RSI 65.2、量增2.06倍、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 100,
-    "volatility": 40,
-    "rel_strength": 70.6,
-    "fundamental": 100.0
-   },
-   "rank": 3
-  },
-  {
-   "id": "GE",
-   "name": "GE",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 90.1,
-   "price": 336.7799987792969,
-   "position": 56.2,
-   "reason": "多頭排列、RSI 59.3、量增1.5倍、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 60,
-    "volatility": 100,
-    "rel_strength": 61.3,
-    "fundamental": 100.0
-   },
-   "rank": 4
-  },
-  {
-   "id": "CASY",
-   "name": "CASY",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.6,
-   "price": 722.52001953125,
-   "position": 34.8,
-   "reason": "多頭排列、RSI 59.9、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 60,
-    "volatility": 100,
-    "rel_strength": 56.0,
-    "fundamental": 100.0
-   },
-   "rank": 5
   },
   {
    "id": "EXPD",
    "name": "EXPD",
    "category": "個股-",
    "is_etf": false,
-   "score": 88.4,
-   "price": 206.99000549316406,
-   "position": 91.3,
-   "reason": "多頭排列、RSI 67.7、基本面強",
+   "score": 88.3,
+   "price": 206.60000610351562,
+   "position": 90.8,
+   "reason": "多頭排列、RSI 67.3、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 88.9,
+    "rel_strength": 88.4,
     "fundamental": 100.0
    },
-   "rank": 6
+   "rank": 2
   },
   {
    "id": "IBM",
@@ -124,9 +48,9 @@
    "category": "個股-",
    "is_etf": false,
    "score": 88.0,
-   "price": 270.5899963378906,
-   "position": 71.6,
-   "reason": "多頭排列、RSI 70.5、量增1.53倍、基本面強",
+   "price": 270.9800109863281,
+   "position": 72.0,
+   "reason": "多頭排列、RSI 70.7、量增1.87倍、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 65,
@@ -135,24 +59,100 @@
     "rel_strength": 100.0,
     "fundamental": 75.0
    },
-   "rank": 7
+   "rank": 3
   },
   {
-   "id": "OMC",
-   "name": "OMC",
+   "id": "TKO",
+   "name": "TKO",
    "category": "個股-",
    "is_etf": false,
-   "score": 88.0,
-   "price": 93.47000122070312,
-   "position": 99.7,
-   "reason": "多頭排列、RSI 68.2、基本面強",
+   "score": 87.6,
+   "price": 210.9199981689453,
+   "position": 84.0,
+   "reason": "多頭排列、RSI 69.9、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
-    "volume": 60,
-    "volatility": 40,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 80.6,
+    "fundamental": 100.0
+   },
+   "rank": 4
+  },
+  {
+   "id": "CBOE",
+   "name": "CBOE",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.5,
+   "price": 376.81500244140625,
+   "position": 96.5,
+   "reason": "多頭排列、RSI 66.4、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 30,
+    "volatility": 100,
     "rel_strength": 100.0,
     "fundamental": 100.0
+   },
+   "rank": 5
+  },
+  {
+   "id": "LUV",
+   "name": "LUV",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.5,
+   "price": 46.0099983215332,
+   "position": 53.8,
+   "reason": "多頭排列、RSI 54.6、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 100.0
+   },
+   "rank": 6
+  },
+  {
+   "id": "MRNA",
+   "name": "MRNA",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.5,
+   "price": 250.72999572753906,
+   "position": 83.9,
+   "reason": "多頭排列、RSI 60.1、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 90.0
+   },
+   "rank": 7
+  },
+  {
+   "id": "WAT",
+   "name": "WAT",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.5,
+   "price": 482.70001220703125,
+   "position": 98.9,
+   "reason": "多頭排列、RSI 60.7、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 90.0
    },
    "rank": 8
   },
@@ -161,36 +161,36 @@
    "name": "Schwab 高股息",
    "category": "高股息型 ETF",
    "is_etf": true,
-   "score": 69.4,
-   "price": 35.709999084472656,
-   "position": 68.7,
-   "reason": "多頭排列、RSI 57.0",
+   "score": 65.1,
+   "price": 35.61759948730469,
+   "position": 67.3,
+   "reason": "多頭排列、RSI 56.1",
    "factors": {
     "trend": 100,
     "momentum": 90,
-    "volume": 60,
+    "volume": 30,
     "volatility": 40,
-    "rel_strength": 71.0,
-    "fundamental": 31.3
+    "rel_strength": 70.3,
+    "fundamental": 32.7
    },
    "rank": 9
   },
   {
-   "id": "VYM",
-   "name": "Vanguard 高股息",
-   "category": "高股息型 ETF",
+   "id": "QQQ",
+   "name": "Invesco Nasdaq 100",
+   "category": "科技市值型 ETF",
    "is_etf": true,
-   "score": 68.5,
-   "price": 161.42999267578125,
-   "position": 53.8,
-   "reason": "多頭排列、RSI 52.7",
+   "score": 41.6,
+   "price": 644.3800048828125,
+   "position": 23.9,
+   "reason": "RSI 43.2、量增4.25倍、基本面強",
    "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
+    "trend": 0,
+    "momentum": 65,
+    "volume": 40,
     "volatility": 40,
-    "rel_strength": 57.7,
-    "fundamental": 46.2
+    "rel_strength": 34.0,
+    "fundamental": 76.1
    },
    "rank": 10
   }
