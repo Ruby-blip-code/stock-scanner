@@ -1,130 +1,130 @@
 {
  "regime": "neutral",
- "generated_at": "2026-12-09T18:06:12",
+ "generated_at": "2026-12-10T19:56:19",
  "gainers": [
   {
-   "id": "MU",
-   "name": "MU",
-   "price": 730.17,
-   "chg": 9.78,
-   "vr": 2.0,
-   "value": 371.3
+   "id": "SKYD",
+   "name": "SKYD",
+   "price": 6.97,
+   "chg": 8.06,
+   "vr": 1.6,
+   "value": 1.5
   },
   {
-   "id": "COIN",
-   "name": "COIN",
-   "price": 107.47,
-   "chg": 8.92,
-   "vr": 1.3,
-   "value": 10.2
+   "id": "CPRT",
+   "name": "CPRT",
+   "price": 31.99,
+   "chg": 4.61,
+   "vr": 0.9,
+   "value": 3.3
   },
   {
-   "id": "SNPS",
-   "name": "SNPS",
-   "price": 447.45,
-   "chg": 6.59,
-   "vr": 1.9,
-   "value": 9.8
+   "id": "AVGO",
+   "name": "AVGO",
+   "price": 324.83,
+   "chg": 2.67,
+   "vr": 1.2,
+   "value": 117.1
   },
   {
-   "id": "CMG",
-   "name": "CMG",
-   "price": 40.34,
-   "chg": 5.74,
+   "id": "AZO",
+   "name": "AZO",
+   "price": 3150.05,
+   "chg": 2.26,
+   "vr": 2.1,
+   "value": 11.6
+  },
+  {
+   "id": "VRSK",
+   "name": "VRSK",
+   "price": 212.67,
+   "chg": 1.98,
    "vr": 1.1,
-   "value": 4.2
-  },
-  {
-   "id": "SMCI",
-   "name": "SMCI",
-   "price": 23.42,
-   "chg": 4.86,
-   "vr": 0.6,
-   "value": 4.3
+   "value": 3.4
   }
  ],
  "losers": [
   {
-   "id": "OKTA",
-   "name": "OKTA",
-   "price": 209.77,
-   "chg": -6.13,
-   "vr": 0.5,
-   "value": 3.1
+   "id": "CIEN",
+   "name": "CIEN",
+   "price": 230.66,
+   "chg": -12.71,
+   "vr": 2.6,
+   "value": 16.7
   },
   {
-   "id": "ADBE",
-   "name": "ADBE",
-   "price": 210.02,
-   "chg": -4.79,
-   "vr": 1.4,
-   "value": 8.0
+   "id": "TQQQ",
+   "name": "ProShares Nasdaq 正3",
+   "price": 44.9,
+   "chg": -8.59,
+   "vr": 1.2,
+   "value": 59.5
   },
   {
-   "id": "NTRS",
-   "name": "NTRS",
-   "price": 162.43,
-   "chg": -4.04,
-   "vr": 0.7,
+   "id": "URI",
+   "name": "URI",
+   "price": 1069.74,
+   "chg": -8.45,
+   "vr": 0.8,
+   "value": 4.7
+  },
+  {
+   "id": "PFG",
+   "name": "PFG",
+   "price": 98.66,
+   "chg": -8.2,
+   "vr": 0.8,
    "value": 0.8
   },
   {
-   "id": "MSFT",
-   "name": "MSFT",
-   "price": 457.87,
-   "chg": -3.99,
-   "vr": 1.2,
-   "value": 101.7
-  },
-  {
-   "id": "LUV",
-   "name": "LUV",
-   "price": 42.36,
-   "chg": -3.97,
-   "vr": 1.4,
-   "value": 1.7
+   "id": "VRT",
+   "name": "VRT",
+   "price": 171.21,
+   "chg": -7.47,
+   "vr": 0.8,
+   "value": 8.9
   }
  ],
  "volume": [
   {
    "id": "QQQ",
    "name": "Invesco Nasdaq 100",
-   "price": 650.51,
-   "chg": 0.12,
-   "vr": 8.1,
-   "value": 1995.9
+   "price": 635.06,
+   "chg": -2.85,
+   "vr": 10.8,
+   "value": 3684.7
   },
   {
-   "id": "TSLA",
-   "name": "TSLA",
-   "price": 355.45,
-   "chg": -2.54,
-   "vr": 5.0,
-   "value": 427.7
+   "id": "VOO",
+   "name": "Vanguard S&P 500",
+   "price": 648.58,
+   "chg": -2.63,
+   "vr": 4.1,
+   "value": 296.6
   },
   {
-   "id": "LULU",
-   "name": "LULU",
-   "price": 97.11,
-   "chg": 1.03,
-   "vr": 3.6,
-   "value": 7.6
+   "id": "KO",
+   "name": "KO",
+   "price": 94.56,
+   "chg": -1.58,
+   "vr": 2.9,
+   "value": 54.3
   },
   {
-   "id": "GPC",
-   "name": "GPC",
-   "price": 126.64,
-   "chg": 1.95,
-   "vr": 3.3,
-   "value": 2.8
+   "id": "CIEN",
+   "name": "CIEN",
+   "price": 230.66,
+   "chg": -12.71,
+   "vr": 2.6,
+   "value": 16.7
   },
   {
    "id": "NVDA",
    "name": "NVDA",
-   "price": 132.26,
-   "chg": 1.85,
+   "price": 126.28,
+   "chg": -4.92,
    "vr": 2.6,
-   "value": 922.9
+   "value": 1193.7
   }
  ],
  "industries": [],
