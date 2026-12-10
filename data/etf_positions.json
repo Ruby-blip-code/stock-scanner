@@ -1,53 +1,45 @@
 {
- "generated_at": "2026-12-09T00:36:31",
+ "generated_at": "2026-12-10T08:19:05",
  "etfs": [
   {
    "market": "台股",
    "id": "00662",
    "name": "富邦NASDAQ",
    "type": "海外市值型",
-   "position": 2.4,
-   "price": 22.49
+   "position": 3.5,
+   "price": 22.53
   },
   {
    "market": "美股",
    "id": "TQQQ",
    "name": "ProShares Nasdaq 正3",
    "type": "槓桿型(新手避開)",
-   "position": 5.4,
-   "price": 48.19
+   "position": 7.9,
+   "price": 49.12
   },
   {
    "market": "美股",
    "id": "SMH",
    "name": "VanEck 半導體",
    "type": "產業型",
-   "position": 13.3,
-   "price": 422.91
-  },
-  {
-   "market": "台股",
-   "id": "00891",
-   "name": "中信關鍵半導體",
-   "type": "產業型",
-   "position": 16.8,
-   "price": 27.67
+   "position": 14.8,
+   "price": 435.76
   },
   {
    "market": "台股",
    "id": "00893",
    "name": "國泰智能電動車",
    "type": "產業型",
-   "position": 18.1,
-   "price": 37.51
+   "position": 16.9,
+   "price": 37.03
   },
   {
    "market": "台股",
-   "id": "00929",
-   "name": "復華台灣科技優息",
-   "type": "高股息型",
-   "position": 18.4,
-   "price": 23.07
+   "id": "00891",
+   "name": "中信關鍵半導體",
+   "type": "產業型",
+   "position": 17.1,
+   "price": 27.84
   },
   {
    "market": "台股",
@@ -55,127 +47,135 @@
    "name": "富邦台50",
    "type": "市值型",
    "position": 18.7,
-   "price": 205.8
+   "price": 205.65
   },
   {
    "market": "台股",
-   "id": "0056",
-   "name": "元大高股息",
+   "id": "00929",
+   "name": "復華台灣科技優息",
    "type": "高股息型",
-   "position": 22.3,
-   "price": 46.5
+   "position": 18.9,
+   "price": 23.19
   },
   {
    "market": "台股",
    "id": "00878",
    "name": "國泰永續高股息",
    "type": "高股息型",
-   "position": 23.6,
-   "price": 28.5
+   "position": 23.4,
+   "price": 28.45
   },
   {
-   "market": "美股",
-   "id": "QQQ",
-   "name": "Invesco Nasdaq 100",
-   "type": "科技市值型",
-   "position": 24.9,
-   "price": 649.73
+   "market": "台股",
+   "id": "0056",
+   "name": "元大高股息",
+   "type": "高股息型",
+   "position": 23.5,
+   "price": 46.84
   },
   {
    "market": "台股",
    "id": "00919",
    "name": "群益台灣精選高息",
    "type": "高股息型",
-   "position": 25.9,
-   "price": 27.4
+   "position": 25.4,
+   "price": 27.31
   },
   {
-   "market": "台股",
-   "id": "00631L",
-   "name": "元大台灣50正2",
-   "type": "槓桿型(新手避開)",
-   "position": 28.1,
-   "price": 24.68
+   "market": "美股",
+   "id": "QQQ",
+   "name": "Invesco Nasdaq 100",
+   "type": "科技市值型",
+   "position": 26.6,
+   "price": 653.69
   },
   {
    "market": "台股",
    "id": "0050",
    "name": "元大台灣50",
    "type": "市值型",
+   "position": 28.0,
+   "price": 91.1
+  },
+  {
+   "market": "台股",
+   "id": "00631L",
+   "name": "元大台灣50正2",
+   "type": "槓桿型(新手避開)",
    "position": 28.6,
-   "price": 91.3
-  },
-  {
-   "market": "美股",
-   "id": "BND",
-   "name": "Vanguard 總體債券",
-   "type": "債券型",
-   "position": 30.2,
-   "price": 70.88
-  },
-  {
-   "market": "美股",
-   "id": "TLT",
-   "name": "iShares 20年美債",
-   "type": "債券型",
-   "position": 31.6,
-   "price": 80.38
+   "price": 24.57
   },
   {
    "market": "美股",
    "id": "VT",
    "name": "Vanguard 全世界",
    "type": "市值型",
-   "position": 32.1,
-   "price": 150.14
+   "position": 33.1,
+   "price": 150.5
   },
   {
    "market": "美股",
    "id": "VOO",
    "name": "Vanguard S&P 500",
    "type": "市值型",
-   "position": 33.3,
-   "price": 665.88
+   "position": 33.4,
+   "price": 666.08
   },
   {
    "market": "美股",
    "id": "VTI",
    "name": "Vanguard 全美股",
    "type": "市值型",
-   "position": 33.7,
-   "price": 357.76
+   "position": 33.9,
+   "price": 357.97
   },
   {
    "market": "台股",
    "id": "00757",
    "name": "統一FANG+",
    "type": "海外主題型",
-   "position": 34.8,
-   "price": 127.55
+   "position": 36.4,
+   "price": 128.1
+  },
+  {
+   "market": "美股",
+   "id": "TLT",
+   "name": "iShares 20年美債",
+   "type": "債券型",
+   "position": 44.5,
+   "price": 81.07
+  },
+  {
+   "market": "美股",
+   "id": "BND",
+   "name": "Vanguard 總體債券",
+   "type": "債券型",
+   "position": 46.3,
+   "price": 71.13
   },
   {
    "market": "美股",
    "id": "VYM",
    "name": "Vanguard 高股息",
    "type": "高股息型",
-   "position": 48.1,
-   "price": 160.11
+   "position": 49.1,
+   "price": 160.32
   },
   {
    "market": "台股",
    "id": "00632R",
    "name": "元大台灣50反1",
    "type": "反向型(新手避開)",
-   "position": 59.7,
-   "price": 11.26
+   "position": 59.8,
+   "price": 11.27
   },
   {
    "market": "美股",
    "id": "SCHD",
    "name": "Schwab 高股息",
    "type": "高股息型",
-   "position": 65.1,
-   "price": 35.57
+   "position": 63.6,
+   "price": 35.18
   }
  ]
 }
