@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:45:53",
+ "generated_at": "2026-12-12T10:08:29",
  "etfs": [
   {
    "market": "台股",
@@ -14,16 +14,8 @@
    "id": "TQQQ",
    "name": "ProShares Nasdaq 正3",
    "type": "槓桿型(新手避開)",
-   "position": 2.2,
-   "price": 44.38
-  },
-  {
-   "market": "美股",
-   "id": "SMH",
-   "name": "VanEck 半導體",
-   "type": "產業型",
-   "position": 12.1,
-   "price": 413.49
+   "position": 3.3,
+   "price": 45.92
   },
   {
    "market": "台股",
@@ -50,6 +42,14 @@
    "price": 25.95
   },
   {
+   "market": "美股",
+   "id": "SMH",
+   "name": "VanEck 半導體",
+   "type": "產業型",
+   "position": 14.4,
+   "price": 427.03
+  },
+  {
    "market": "台股",
    "id": "00929",
    "name": "復華台灣科技優息",
@@ -74,20 +74,20 @@
    "price": 27.5
   },
   {
-   "market": "美股",
-   "id": "QQQ",
-   "name": "Invesco Nasdaq 100",
-   "type": "科技市值型",
-   "position": 20.4,
-   "price": 632.6
-  },
-  {
    "market": "台股",
    "id": "00919",
    "name": "群益台灣精選高息",
    "type": "高股息型",
    "position": 22.1,
    "price": 26.49
+  },
+  {
+   "market": "美股",
+   "id": "QQQ",
+   "name": "Invesco Nasdaq 100",
+   "type": "科技市值型",
+   "position": 22.2,
+   "price": 640.57
   },
   {
    "market": "台股",
@@ -102,8 +102,8 @@
    "id": "VT",
    "name": "Vanguard 全世界",
    "type": "市值型",
-   "position": 24.5,
-   "price": 146.0
+   "position": 24.7,
+   "price": 146.11
   },
   {
    "market": "台股",
@@ -118,16 +118,16 @@
    "id": "VOO",
    "name": "Vanguard S&P 500",
    "type": "市值型",
-   "position": 26.5,
-   "price": 646.73
+   "position": 27.4,
+   "price": 648.43
   },
   {
    "market": "美股",
    "id": "VTI",
    "name": "Vanguard 全美股",
    "type": "市值型",
-   "position": 27.0,
-   "price": 347.49
+   "position": 27.8,
+   "price": 348.38
   },
   {
    "market": "台股",
@@ -142,32 +142,32 @@
    "id": "VYM",
    "name": "Vanguard 高股息",
    "type": "高股息型",
-   "position": 35.0,
-   "price": 156.64
-  },
-  {
-   "market": "美股",
-   "id": "TLT",
-   "name": "iShares 20年美債",
-   "type": "債券型",
-   "position": 52.3,
-   "price": 81.55
-  },
-  {
-   "market": "美股",
-   "id": "BND",
-   "name": "Vanguard 總體債券",
-   "type": "債券型",
-   "position": 52.3,
-   "price": 71.25
+   "position": 33.6,
+   "price": 156.12
   },
   {
    "market": "美股",
    "id": "SCHD",
    "name": "Schwab 高股息",
    "type": "高股息型",
-   "position": 54.4,
-   "price": 34.35
+   "position": 50.2,
+   "price": 34.02
+  },
+  {
+   "market": "美股",
+   "id": "TLT",
+   "name": "iShares 20年美債",
+   "type": "債券型",
+   "position": 55.5,
+   "price": 81.78
+  },
+  {
+   "market": "美股",
+   "id": "BND",
+   "name": "Vanguard 總體債券",
+   "type": "債券型",
+   "position": 56.3,
+   "price": 71.34
   },
   {
    "market": "台股",
