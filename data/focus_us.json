@@ -1,130 +1,130 @@
 {
  "regime": "neutral",
- "generated_at": "2026-12-14T21:17:01",
+ "generated_at": "2026-12-15T14:41:36",
  "gainers": [
   {
-   "id": "SKYD",
-   "name": "SKYD",
-   "price": 7.73,
-   "chg": 9.49,
-   "vr": 7.4,
-   "value": 8.5
-  },
-  {
-   "id": "DDOG",
-   "name": "DDOG",
-   "price": 176.0,
-   "chg": 6.44,
-   "vr": 0.9,
-   "value": 9.3
-  },
-  {
-   "id": "PCG",
-   "name": "PCG",
-   "price": 14.41,
-   "chg": 6.03,
-   "vr": 2.4,
-   "value": 8.7
-  },
-  {
-   "id": "INCY",
-   "name": "INCY",
-   "price": 123.44,
-   "chg": 5.88,
-   "vr": 1.2,
-   "value": 2.2
-  },
-  {
-   "id": "PFG",
-   "name": "PFG",
-   "price": 94.16,
-   "chg": 5.04,
-   "vr": 3.6,
-   "value": 4.7
-  }
- ],
- "losers": [
-  {
-   "id": "TTWO",
-   "name": "TTWO",
-   "price": 210.07,
-   "chg": -9.44,
-   "vr": 0.8,
-   "value": 8.7
-  },
-  {
-   "id": "BMY",
-   "name": "BMY",
-   "price": 54.87,
-   "chg": -8.41,
-   "vr": 5.5,
-   "value": 36.4
-  },
-  {
-   "id": "EXPE",
-   "name": "EXPE",
-   "price": 240.69,
-   "chg": -6.04,
-   "vr": 0.8,
-   "value": 2.6
-  },
-  {
-   "id": "CMG",
-   "name": "CMG",
-   "price": 37.69,
-   "chg": -5.79,
-   "vr": 3.3,
-   "value": 17.5
-  },
-  {
-   "id": "BA",
-   "name": "BA",
-   "price": 151.18,
-   "chg": -5.44,
-   "vr": 3.7,
-   "value": 37.7
-  }
- ],
- "volume": [
-  {
-   "id": "SKYD",
-   "name": "SKYD",
-   "price": 7.73,
-   "chg": 9.49,
-   "vr": 7.4,
-   "value": 8.5
-  },
-  {
-   "id": "BMY",
-   "name": "BMY",
-   "price": 54.87,
-   "chg": -8.41,
-   "vr": 5.5,
-   "value": 36.4
+   "id": "ORCL",
+   "name": "ORCL",
+   "price": 107.82,
+   "chg": 9.35,
+   "vr": 3.5,
+   "value": 24.9
   },
   {
    "id": "TSLA",
    "name": "TSLA",
-   "price": 362.44,
-   "chg": 3.8,
-   "vr": 5.4,
-   "value": 689.5
+   "price": 377.1,
+   "chg": 4.01,
+   "vr": 1.6,
+   "value": 43.1
   },
   {
-   "id": "QQQ",
-   "name": "Invesco Nasdaq 100",
-   "price": 631.76,
-   "chg": -1.38,
-   "vr": 5.0,
-   "value": 1748.9
+   "id": "MRVL",
+   "name": "MRVL",
+   "price": 152.84,
+   "chg": 3.61,
+   "vr": 0.4,
+   "value": 3.2
   },
   {
-   "id": "MLM",
-   "name": "MLM",
-   "price": 560.08,
-   "chg": -0.16,
-   "vr": 4.2,
-   "value": 19.1
+   "id": "LITE",
+   "name": "LITE",
+   "price": 595.67,
+   "chg": 3.59,
+   "vr": 0.4,
+   "value": 1.9
+  },
+  {
+   "id": "MU",
+   "name": "MU",
+   "price": 764.64,
+   "chg": 3.38,
+   "vr": 0.7,
+   "value": 43.0
+  }
+ ],
+ "losers": [
+  {
+   "id": "PFE",
+   "name": "PFE",
+   "price": 27.01,
+   "chg": -3.38,
+   "vr": 1.7,
+   "value": 2.8
+  },
+  {
+   "id": "ADBE",
+   "name": "ADBE",
+   "price": 200.28,
+   "chg": -2.27,
+   "vr": 0.8,
+   "value": 1.7
+  },
+  {
+   "id": "COIN",
+   "name": "COIN",
+   "price": 92.71,
+   "chg": -2.09,
+   "vr": 0.5,
+   "value": 0.9
+  },
+  {
+   "id": "ACN",
+   "name": "ACN",
+   "price": 229.42,
+   "chg": -1.93,
+   "vr": 0.3,
+   "value": 0.6
+  },
+  {
+   "id": "IBM",
+   "name": "IBM",
+   "price": 266.6,
+   "chg": -1.53,
+   "vr": 0.3,
+   "value": 1.0
+  }
+ ],
+ "volume": [
+  {
+   "id": "ORCL",
+   "name": "ORCL",
+   "price": 107.82,
+   "chg": 9.35,
+   "vr": 3.5,
+   "value": 24.9
+  },
+  {
+   "id": "PFE",
+   "name": "PFE",
+   "price": 27.01,
+   "chg": -3.38,
+   "vr": 1.7,
+   "value": 2.8
+  },
+  {
+   "id": "TSLA",
+   "name": "TSLA",
+   "price": 377.1,
+   "chg": 4.01,
+   "vr": 1.6,
+   "value": 43.1
+  },
+  {
+   "id": "TQQQ",
+   "name": "ProShares Nasdaq 正3",
+   "price": 45.16,
+   "chg": 2.49,
+   "vr": 1.1,
+   "value": 12.1
+  },
+  {
+   "id": "VOO",
+   "name": "Vanguard S&P 500",
+   "price": 643.58,
+   "chg": 0.4,
+   "vr": 0.9,
+   "value": 14.9
   }
  ],
  "industries": [],
