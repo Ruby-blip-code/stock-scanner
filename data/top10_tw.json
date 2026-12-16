@@ -1,25 +1,25 @@
 {
  "market": "tw",
  "regime": "neutral",
- "generated_at": "2026-12-12T07:01:11",
+ "generated_at": "2026-12-16T06:57:45",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
   {
-   "id": "1210",
-   "name": "大成",
-   "category": "個股-食品工業",
+   "id": "3661",
+   "name": "世芯-KY",
+   "category": "個股-半導體業",
    "is_etf": false,
-   "score": 95.0,
-   "price": 52.7,
-   "position": 63.3,
-   "reason": "多頭排列、RSI 59.9、量增1.91倍、基本面強",
+   "score": 94.0,
+   "price": 4495.0,
+   "position": 77.4,
+   "reason": "多頭排列、RSI 60.3、量增1.62倍、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 100,
-    "volatility": 100,
+    "volatility": 40,
     "rel_strength": 100.0,
-    "fundamental": 75.0
+    "fundamental": 100.0
    },
    "rank": 1
   },
@@ -29,9 +29,9 @@
    "category": "個股-化學生技醫療",
    "is_etf": false,
    "score": 94.0,
-   "price": 17.4,
-   "position": 91.9,
-   "reason": "多頭排列、RSI 59.8、量增1.58倍、基本面強",
+   "price": 17.7,
+   "position": 94.4,
+   "reason": "多頭排列、RSI 60.2、量增1.72倍、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -43,52 +43,90 @@
    "rank": 2
   },
   {
-   "id": "4916",
-   "name": "事欣科",
+   "id": "2474",
+   "name": "可成",
    "category": "個股-電子工業",
    "is_etf": false,
-   "score": 94.0,
-   "price": 105.0,
-   "position": 52.9,
-   "reason": "多頭排列、RSI 51.0、量增1.59倍、基本面強",
+   "score": 93.0,
+   "price": 207.5,
+   "position": 71.3,
+   "reason": "多頭排列、RSI 64.3、量增1.55倍",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 100,
-    "volatility": 40,
+    "volatility": 100,
     "rel_strength": 100.0,
-    "fundamental": 100.0
+    "fundamental": 65.0
    },
    "rank": 3
   },
   {
-   "id": "1229",
-   "name": "聯華",
-   "category": "個股-食品工業",
+   "id": "00991B",
+   "name": "貝萊德A級公司債",
+   "category": "個股-ETF",
    "is_etf": false,
-   "score": 89.0,
-   "price": 41.05,
-   "position": 55.6,
-   "reason": "多頭排列、RSI 56.7、基本面強",
+   "score": 90.0,
+   "price": 15.25,
+   "position": 56.3,
+   "reason": "多頭排列、RSI 58.7、量增2.44倍",
    "factors": {
     "trend": 100,
     "momentum": 100,
-    "volume": 60,
+    "volume": 100,
     "volatility": 100,
     "rel_strength": 100.0,
-    "fundamental": 75.0
+    "fundamental": 50.0
    },
    "rank": 4
   },
   {
-   "id": "00882",
-   "name": "中信中國高股息",
+   "id": "3715",
+   "name": "定穎投控",
+   "category": "個股-電子工業",
+   "is_etf": false,
+   "score": 90.0,
+   "price": 159.5,
+   "position": 46.2,
+   "reason": "多頭排列、RSI 56.9、量增1.52倍、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 100,
+    "volatility": 40,
+    "rel_strength": 100.0,
+    "fundamental": 90.0
+   },
+   "rank": 5
+  },
+  {
+   "id": "2468",
+   "name": "華經",
+   "category": "個股-資訊服務業",
+   "is_etf": false,
+   "score": 90.0,
+   "price": 70.7,
+   "position": 84.4,
+   "reason": "多頭排列、RSI 54.0、量增1.63倍、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 100,
+    "volatility": 40,
+    "rel_strength": 100.0,
+    "fundamental": 90.0
+   },
+   "rank": 6
+  },
+  {
+   "id": "00985B",
+   "name": "群益ESG投等債0-5",
    "category": "個股-ETF",
    "is_etf": false,
    "score": 88.0,
-   "price": 15.25,
-   "position": 48.4,
-   "reason": "多頭排列、RSI 51.5、量增1.76倍",
+   "price": 10.44,
+   "position": 97.4,
+   "reason": "多頭排列、RSI 65.1、量增1.61倍",
    "factors": {
     "trend": 100,
     "momentum": 90,
@@ -97,36 +135,17 @@
     "rel_strength": 100.0,
     "fundamental": 50.0
    },
-   "rank": 5
-  },
-  {
-   "id": "3703",
-   "name": "欣陸",
-   "category": "個股-建材營造",
-   "is_etf": false,
-   "score": 88.0,
-   "price": 22.15,
-   "position": 77.2,
-   "reason": "多頭排列、RSI 56.3、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 60,
-    "volatility": 40,
-    "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "3029",
    "name": "零壹",
-   "category": "個股-電子工業",
+   "category": "個股-資訊服務業",
    "is_etf": false,
    "score": 88.0,
-   "price": 145.0,
-   "position": 94.1,
-   "reason": "多頭排列、RSI 60.6、基本面強",
+   "price": 150.5,
+   "position": 97.8,
+   "reason": "多頭排列、RSI 62.8、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -135,62 +154,43 @@
     "rel_strength": 100.0,
     "fundamental": 100.0
    },
-   "rank": 7
-  },
-  {
-   "id": "2471",
-   "name": "資通",
-   "category": "個股-資訊服務業",
-   "is_etf": false,
-   "score": 87.0,
-   "price": 76.0,
-   "position": 87.1,
-   "reason": "多頭排列、RSI 57.0、量增2.31倍、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 90,
-    "volume": 100,
-    "volatility": 40,
-    "rel_strength": 100.0,
-    "fundamental": 75.0
-   },
    "rank": 8
   },
   {
-   "id": "00757",
-   "name": "統一FANG+",
-   "category": "海外主題型 ETF",
+   "id": "00929",
+   "name": "復華台灣科技優息",
+   "category": "高股息型 ETF",
    "is_etf": true,
-   "score": 48.3,
-   "price": 124.95,
-   "position": 27.5,
-   "reason": "RSI 40.1、基本面強",
+   "score": 47.0,
+   "price": 22.42,
+   "position": 17.1,
+   "reason": "RSI 42.3、基本面強",
    "factors": {
     "trend": 0,
     "momentum": 65,
     "volume": 60,
     "volatility": 40,
-    "rel_strength": 77.8,
-    "fundamental": 72.5
+    "rel_strength": 44.3,
+    "fundamental": 82.9
    },
    "rank": 9
   },
   {
-   "id": "00662",
-   "name": "富邦NASDAQ",
-   "category": "海外市值型 ETF",
+   "id": "006208",
+   "name": "富邦台50",
+   "category": "市值型 ETF",
    "is_etf": true,
-   "score": 44.7,
-   "price": 21.85,
-   "position": 1.7,
-   "reason": "RSI 10.3、量增1.86倍、基本面強",
+   "score": 45.0,
+   "price": 194.25,
+   "position": 14.4,
+   "reason": "RSI 38.0、量增1.54倍、基本面強",
    "factors": {
     "trend": 0,
-    "momentum": 30,
+    "momentum": 20,
     "volume": 100,
     "volatility": 40,
-    "rel_strength": 0.0,
-    "fundamental": 98.3
+    "rel_strength": 48.5,
+    "fundamental": 85.6
    },
    "rank": 10
   }
