@@ -1,130 +1,130 @@
 {
  "regime": "neutral",
- "generated_at": "2026-12-15T14:41:36",
+ "generated_at": "2026-12-16T15:30:37",
  "gainers": [
+  {
+   "id": "JBL",
+   "name": "JBL",
+   "price": 273.4,
+   "chg": 17.1,
+   "vr": 4.8,
+   "value": 4.5
+  },
   {
    "id": "ORCL",
    "name": "ORCL",
-   "price": 107.82,
-   "chg": 9.35,
-   "vr": 3.5,
-   "value": 24.9
+   "price": 110.85,
+   "chg": 12.42,
+   "vr": 1.8,
+   "value": 20.6
   },
   {
-   "id": "TSLA",
-   "name": "TSLA",
-   "price": 377.1,
-   "chg": 4.01,
-   "vr": 1.6,
-   "value": 43.1
+   "id": "FLEX",
+   "name": "FLEX",
+   "price": 79.56,
+   "chg": 11.21,
+   "vr": 1.1,
+   "value": 1.4
   },
   {
-   "id": "MRVL",
-   "name": "MRVL",
-   "price": 152.84,
-   "chg": 3.61,
-   "vr": 0.4,
-   "value": 3.2
+   "id": "FFIV",
+   "name": "FFIV",
+   "price": 432.52,
+   "chg": 9.72,
+   "vr": 0.9,
+   "value": 1.3
   },
   {
-   "id": "LITE",
-   "name": "LITE",
-   "price": 595.67,
-   "chg": 3.59,
-   "vr": 0.4,
-   "value": 1.9
-  },
-  {
-   "id": "MU",
-   "name": "MU",
-   "price": 764.64,
-   "chg": 3.38,
-   "vr": 0.7,
-   "value": 43.0
+   "id": "ILMN",
+   "name": "ILMN",
+   "price": 218.09,
+   "chg": 8.59,
+   "vr": 0.5,
+   "value": 0.6
   }
  ],
  "losers": [
   {
-   "id": "PFE",
-   "name": "PFE",
-   "price": 27.01,
-   "chg": -3.38,
-   "vr": 1.7,
-   "value": 2.8
-  },
-  {
-   "id": "ADBE",
-   "name": "ADBE",
-   "price": 200.28,
-   "chg": -2.27,
-   "vr": 0.8,
-   "value": 1.7
+   "id": "ACN",
+   "name": "ACN",
+   "price": 213.76,
+   "chg": -8.63,
+   "vr": 1.8,
+   "value": 5.5
   },
   {
    "id": "COIN",
    "name": "COIN",
-   "price": 92.71,
-   "chg": -2.09,
-   "vr": 0.5,
-   "value": 0.9
-  },
-  {
-   "id": "ACN",
-   "name": "ACN",
-   "price": 229.42,
-   "chg": -1.93,
-   "vr": 0.3,
-   "value": 0.6
-  },
-  {
-   "id": "IBM",
-   "name": "IBM",
-   "price": 266.6,
-   "chg": -1.53,
-   "vr": 0.3,
-   "value": 1.0
-  }
- ],
- "volume": [
-  {
-   "id": "ORCL",
-   "name": "ORCL",
-   "price": 107.82,
-   "chg": 9.35,
-   "vr": 3.5,
-   "value": 24.9
+   "price": 87.33,
+   "chg": -7.77,
+   "vr": 0.8,
+   "value": 2.2
   },
   {
    "id": "PFE",
    "name": "PFE",
-   "price": 27.01,
-   "chg": -3.38,
-   "vr": 1.7,
-   "value": 2.8
-  },
-  {
-   "id": "TSLA",
-   "name": "TSLA",
-   "price": 377.1,
-   "chg": 4.01,
+   "price": 25.86,
+   "chg": -7.49,
    "vr": 1.6,
-   "value": 43.1
+   "value": 4.0
   },
   {
-   "id": "TQQQ",
-   "name": "ProShares Nasdaq 正3",
-   "price": 45.16,
-   "chg": 2.49,
-   "vr": 1.1,
-   "value": 12.1
+   "id": "AZO",
+   "name": "AZO",
+   "price": 2918.72,
+   "chg": -6.83,
+   "vr": 0.5,
+   "value": 0.9
   },
   {
-   "id": "VOO",
-   "name": "Vanguard S&P 500",
-   "price": 643.58,
-   "chg": 0.4,
-   "vr": 0.9,
-   "value": 14.9
+   "id": "OMC",
+   "name": "OMC",
+   "price": 83.65,
+   "chg": -6.79,
+   "vr": 0.8,
+   "value": 0.5
+  }
+ ],
+ "volume": [
+  {
+   "id": "JBL",
+   "name": "JBL",
+   "price": 273.4,
+   "chg": 17.1,
+   "vr": 4.8,
+   "value": 4.5
+  },
+  {
+   "id": "FICO",
+   "name": "FICO",
+   "price": 620.82,
+   "chg": -0.4,
+   "vr": 3.3,
+   "value": 3.3
+  },
+  {
+   "id": "VT",
+   "name": "Vanguard 全世界",
+   "price": 143.12,
+   "chg": -1.06,
+   "vr": 3.1,
+   "value": 4.8
+  },
+  {
+   "id": "META",
+   "name": "META",
+   "price": 672.78,
+   "chg": 2.07,
+   "vr": 2.0,
+   "value": 62.9
+  },
+  {
+   "id": "MSFT",
+   "name": "MSFT",
+   "price": 420.21,
+   "chg": -1.86,
+   "vr": 2.0,
+   "value": 70.9
   }
  ],
  "industries": [],

@@ -1,23 +1,23 @@
 {
  "market": "us",
  "regime": "neutral",
- "generated_at": "2026-12-15T14:41:36",
+ "generated_at": "2026-12-16T15:30:37",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
   {
-   "id": "ABNB",
-   "name": "ABNB",
+   "id": "APP",
+   "name": "APP",
    "category": "個股-",
    "is_etf": false,
-   "score": 89.5,
-   "price": 186.35000610351562,
-   "position": 89.4,
-   "reason": "多頭排列、RSI 55.9、基本面強",
+   "score": 94.0,
+   "price": 442.3399963378906,
+   "position": 56.2,
+   "reason": "多頭排列、RSI 63.3、量增1.81倍、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
+    "volume": 100,
+    "volatility": 40,
     "rel_strength": 100.0,
     "fundamental": 100.0
    },
@@ -29,9 +29,9 @@
    "category": "個股-",
    "is_etf": false,
    "score": 89.5,
-   "price": 758.35498046875,
-   "position": 43.0,
-   "reason": "多頭排列、RSI 69.7、基本面強",
+   "price": 752.7849731445312,
+   "position": 40.8,
+   "reason": "多頭排列、RSI 66.9、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -47,16 +47,16 @@
    "name": "TDG",
    "category": "個股-",
    "is_etf": false,
-   "score": 89.5,
-   "price": 1262.864990234375,
-   "position": 73.2,
-   "reason": "多頭排列、RSI 60.7、基本面強",
+   "score": 89.3,
+   "price": 1227.4100341796875,
+   "position": 62.3,
+   "reason": "多頭排列、RSI 53.9、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 100.0,
+    "rel_strength": 97.6,
     "fundamental": 100.0
    },
    "rank": 3
@@ -66,16 +66,16 @@
    "name": "FOX",
    "category": "個股-",
    "is_etf": false,
-   "score": 89.0,
-   "price": 63.34000015258789,
-   "position": 84.4,
-   "reason": "多頭排列、RSI 61.3、基本面強",
+   "score": 88.2,
+   "price": 61.56999969482422,
+   "position": 79.0,
+   "reason": "多頭排列、RSI 54.1、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 94.5,
+    "rel_strength": 86.9,
     "fundamental": 100.0
    },
    "rank": 4
@@ -85,67 +85,29 @@
    "name": "FOXA",
    "category": "個股-",
    "is_etf": false,
-   "score": 88.9,
-   "price": 70.77999877929688,
-   "position": 84.0,
-   "reason": "多頭排列、RSI 61.3、基本面強",
+   "score": 88.2,
+   "price": 68.93000030517578,
+   "position": 78.8,
+   "reason": "多頭排列、RSI 54.7、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 94.2,
+    "rel_strength": 87.0,
     "fundamental": 100.0
    },
    "rank": 5
   },
   {
-   "id": "HWM",
-   "name": "HWM",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 87.9,
-   "price": 238.69000244140625,
-   "position": 35.6,
-   "reason": "多頭排列、RSI 61.2、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 83.7,
-    "fundamental": 100.0
-   },
-   "rank": 6
-  },
-  {
-   "id": "GE",
-   "name": "GE",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 87.8,
-   "price": 333.57000732421875,
-   "position": 53.1,
-   "reason": "多頭排列、RSI 52.0、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 82.9,
-    "fundamental": 100.0
-   },
-   "rank": 7
-  },
-  {
-   "id": "CBOE",
-   "name": "CBOE",
+   "id": "SN",
+   "name": "SN",
    "category": "個股-",
    "is_etf": false,
    "score": 87.5,
-   "price": 367.82000732421875,
-   "position": 86.8,
-   "reason": "多頭排列、RSI 54.4、基本面強",
+   "price": 241.13999938964844,
+   "position": 86.5,
+   "reason": "多頭排列、RSI 54.7、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 90,
@@ -154,7 +116,64 @@
     "rel_strength": 100.0,
     "fundamental": 100.0
    },
+   "rank": 6
+  },
+  {
+   "id": "HWM",
+   "name": "HWM",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.4,
+   "price": 234.5749969482422,
+   "position": 33.2,
+   "reason": "多頭排列、RSI 58.0、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 79.2,
+    "fundamental": 100.0
+   },
+   "rank": 7
+  },
+  {
+   "id": "MLM",
+   "name": "MLM",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 86.9,
+   "price": 544.719970703125,
+   "position": 41.7,
+   "reason": "多頭排列、RSI 53.4、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 94.0,
+    "fundamental": 90.0
+   },
    "rank": 8
+  },
+  {
+   "id": "TLT",
+   "name": "iShares 20年美債",
+   "category": "債券型 ETF",
+   "is_etf": true,
+   "score": 74.4,
+   "price": 81.65010070800781,
+   "position": 54.6,
+   "reason": "多頭排列、RSI 57.2",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 60,
+    "volatility": 40,
+    "rel_strength": 73.7,
+    "fundamental": 45.4
+   },
+   "rank": 9
   },
   {
    "id": "BND",
@@ -162,35 +181,16 @@
    "category": "債券型 ETF",
    "is_etf": true,
    "score": 74.4,
-   "price": 71.43990325927734,
-   "position": 62.5,
-   "reason": "多頭排列、RSI 62.9",
+   "price": 71.43499755859375,
+   "position": 62.3,
+   "reason": "多頭排列、RSI 62.7",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
     "rel_strength": 73.9,
-    "fundamental": 37.5
-   },
-   "rank": 9
-  },
-  {
-   "id": "TLT",
-   "name": "iShares 20年美債",
-   "category": "債券型 ETF",
-   "is_etf": true,
-   "score": 69.1,
-   "price": 82.03500366210938,
-   "position": 59.4,
-   "reason": "多頭排列、RSI 60.8",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 40,
-    "rel_strength": 74.9,
-    "fundamental": 40.6
+    "fundamental": 37.7
    },
    "rank": 10
   }
