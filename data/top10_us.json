@@ -1,18 +1,113 @@
 {
  "market": "us",
  "regime": "neutral",
- "generated_at": "2026-12-18T18:43:00",
+ "generated_at": "2026-12-21T21:59:12",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
+  {
+   "id": "CBOE",
+   "name": "CBOE",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 98.0,
+   "price": 368.0400085449219,
+   "position": 85.6,
+   "reason": "多頭排列、RSI 53.2、量增1.68倍、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 100,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 100.0
+   },
+   "rank": 1
+  },
+  {
+   "id": "TKO",
+   "name": "TKO",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 94.0,
+   "price": 220.3699951171875,
+   "position": 95.6,
+   "reason": "多頭排列、RSI 65.7、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 60,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 100.0
+   },
+   "rank": 2
+  },
+  {
+   "id": "TDG",
+   "name": "TDG",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 93.9,
+   "price": 1279.0899658203125,
+   "position": 77.6,
+   "reason": "多頭排列、RSI 62.2、量增1.68倍、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 100,
+    "volatility": 40,
+    "rel_strength": 98.7,
+    "fundamental": 100.0
+   },
+   "rank": 3
+  },
+  {
+   "id": "DOC",
+   "name": "DOC",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 92.7,
+   "price": 20.34000015258789,
+   "position": 65.9,
+   "reason": "多頭排列、RSI 56.6、量增2.02倍、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 100,
+    "volatility": 100,
+    "rel_strength": 66.5,
+    "fundamental": 90.0
+   },
+   "rank": 4
+  },
+  {
+   "id": "CPAY",
+   "name": "CPAY",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 92.0,
+   "price": 458.7300109863281,
+   "position": 88.6,
+   "reason": "多頭排列、RSI 55.1、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 60,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 100.0
+   },
+   "rank": 5
+  },
   {
    "id": "DRI",
    "name": "DRI",
    "category": "個股-",
    "is_etf": false,
    "score": 91.0,
-   "price": 246.0050048828125,
-   "position": 99.4,
-   "reason": "多頭排列、RSI 63.6、量增2.87倍",
+   "price": 241.64999389648438,
+   "position": 95.6,
+   "reason": "多頭排列、RSI 58.4、量增1.55倍",
    "factors": {
     "trend": 100,
     "momentum": 90,
@@ -21,157 +116,62 @@
     "rel_strength": 100.0,
     "fundamental": 65.0
    },
-   "rank": 1
+   "rank": 6
   },
   {
-   "id": "MRNA",
-   "name": "MRNA",
+   "id": "ROL",
+   "name": "ROL",
    "category": "個股-",
    "is_etf": false,
-   "score": 90.0,
-   "price": 245.7100067138672,
-   "position": 78.6,
-   "reason": "多頭排列、RSI 55.6、量增1.99倍、基本面強",
+   "score": 91.0,
+   "price": 37.79999923706055,
+   "position": 35.7,
+   "reason": "多頭排列、RSI 54.7、量增1.93倍",
    "factors": {
     "trend": 100,
     "momentum": 90,
     "volume": 100,
-    "volatility": 40,
-    "rel_strength": 100.0,
-    "fundamental": 90.0
-   },
-   "rank": 2
-  },
-  {
-   "id": "CDW",
-   "name": "CDW",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.5,
-   "price": 189.80999755859375,
-   "position": 99.7,
-   "reason": "多頭排列、RSI 64.2、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
     "volatility": 100,
     "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 3
-  },
-  {
-   "id": "GNRC",
-   "name": "GNRC",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.5,
-   "price": 233.27999877929688,
-   "position": 53.9,
-   "reason": "多頭排列、RSI 61.5、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 4
-  },
-  {
-   "id": "MPWR",
-   "name": "MPWR",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.5,
-   "price": 1535.18994140625,
-   "position": 64.8,
-   "reason": "多頭排列、RSI 60.9、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 5
-  },
-  {
-   "id": "TKO",
-   "name": "TKO",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.5,
-   "price": 213.25999450683594,
-   "position": 88.1,
-   "reason": "多頭排列、RSI 60.5、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 6
-  },
-  {
-   "id": "CCL",
-   "name": "CCL",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.0,
-   "price": 31.485000610351562,
-   "position": 91.6,
-   "reason": "多頭排列、RSI 63.8、量增2.38倍、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 100,
-    "volatility": 40,
-    "rel_strength": 100.0,
-    "fundamental": 75.0
+    "fundamental": 65.0
    },
    "rank": 7
   },
   {
-   "id": "TDG",
-   "name": "TDG",
+   "id": "CASY",
+   "name": "CASY",
    "category": "個股-",
    "is_etf": false,
-   "score": 88.0,
-   "price": 1264.7850341796875,
-   "position": 74.1,
-   "reason": "多頭排列、RSI 60.0、基本面強",
+   "score": 89.5,
+   "price": 757.8599853515625,
+   "position": 42.6,
+   "reason": "多頭排列、RSI 61.4、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
-    "volume": 60,
-    "volatility": 40,
+    "volume": 30,
+    "volatility": 100,
     "rel_strength": 100.0,
     "fundamental": 100.0
    },
    "rank": 8
   },
   {
-   "id": "SMH",
-   "name": "VanEck 半導體",
-   "category": "產業型 ETF",
+   "id": "VOO",
+   "name": "Vanguard S&P 500",
+   "category": "市值型 ETF",
    "is_etf": true,
-   "score": 62.5,
-   "price": 468.1300048828125,
-   "position": 20.3,
-   "reason": "站上20MA、RSI 53.3、基本面強",
+   "score": 68.9,
+   "price": 672.510009765625,
+   "position": 37.8,
+   "reason": "站上20MA、RSI 53.2、量增1.64倍",
    "factors": {
     "trend": 50,
     "momentum": 100,
-    "volume": 60,
+    "volume": 100,
     "volatility": 40,
-    "rel_strength": 10.8,
-    "fundamental": 79.7
+    "rel_strength": 49.4,
+    "fundamental": 62.2
    },
    "rank": 9
   },
@@ -180,17 +180,17 @@
    "name": "Invesco Nasdaq 100",
    "category": "科技市值型 ETF",
    "is_etf": true,
-   "score": 59.9,
-   "price": 675.75,
-   "position": 35.1,
-   "reason": "站上20MA、RSI 55.6、量增6.57倍",
+   "score": 68.3,
+   "price": 678.0,
+   "position": 35.8,
+   "reason": "站上20MA、RSI 56.2、量增1.86倍",
    "factors": {
     "trend": 50,
     "momentum": 100,
-    "volume": 40,
+    "volume": 100,
     "volatility": 40,
-    "rel_strength": 43.8,
-    "fundamental": 64.9
+    "rel_strength": 39.9,
+    "fundamental": 64.2
    },
    "rank": 10
   }

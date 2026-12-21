@@ -1,130 +1,130 @@
 {
  "regime": "neutral",
- "generated_at": "2026-12-18T18:43:00",
+ "generated_at": "2026-12-21T21:59:12",
  "gainers": [
   {
-   "id": "RDDT",
-   "name": "RDDT",
-   "price": 108.33,
-   "chg": 7.76,
-   "vr": 2.2,
-   "value": 7.6
-  },
-  {
-   "id": "APP",
-   "name": "APP",
-   "price": 484.49,
-   "chg": 7.65,
+   "id": "CSGP",
+   "name": "CSGP",
+   "price": 33.13,
+   "chg": 8.77,
    "vr": 0.9,
-   "value": 19.0
+   "value": 1.6
   },
   {
-   "id": "CCL",
-   "name": "CCL",
-   "price": 31.49,
-   "chg": 7.31,
-   "vr": 2.4,
-   "value": 9.7
+   "id": "GM",
+   "name": "GM",
+   "price": 91.42,
+   "chg": 7.43,
+   "vr": 0.9,
+   "value": 8.5
   },
   {
-   "id": "NCLH",
-   "name": "NCLH",
-   "price": 19.52,
-   "chg": 7.02,
-   "vr": 3.2,
-   "value": 7.4
+   "id": "VST",
+   "name": "VST",
+   "price": 148.88,
+   "chg": 6.45,
+   "vr": 2.2,
+   "value": 15.9
   },
   {
-   "id": "CHTR",
-   "name": "CHTR",
-   "price": 184.85,
-   "chg": 6.76,
-   "vr": 0.5,
-   "value": 2.3
+   "id": "TWLO",
+   "name": "TWLO",
+   "price": 178.26,
+   "chg": 5.54,
+   "vr": 1.4,
+   "value": 5.5
+  },
+  {
+   "id": "F",
+   "name": "F",
+   "price": 12.49,
+   "chg": 5.35,
+   "vr": 1.7,
+   "value": 12.8
   }
  ],
  "losers": [
   {
-   "id": "SNDK",
-   "name": "SNDK",
-   "price": 89.72,
-   "chg": -7.07,
-   "vr": 0.9,
-   "value": 76.2
-  },
-  {
-   "id": "MU",
-   "name": "MU",
-   "price": 810.75,
-   "chg": -5.71,
+   "id": "HAS",
+   "name": "HAS",
+   "price": 105.08,
+   "chg": -6.49,
    "vr": 1.5,
-   "value": 397.6
+   "value": 4.5
   },
   {
-   "id": "NKE",
-   "name": "NKE",
-   "price": 32.4,
-   "chg": -4.72,
-   "vr": 2.4,
-   "value": 15.5
+   "id": "CHTR",
+   "name": "CHTR",
+   "price": 174.91,
+   "chg": -4.89,
+   "vr": 0.7,
+   "value": 4.5
   },
   {
-   "id": "WDC",
-   "name": "WDC",
-   "price": 364.11,
-   "chg": -4.19,
-   "vr": 1.1,
-   "value": 21.6
+   "id": "TGT",
+   "name": "TGT",
+   "price": 159.19,
+   "chg": -4.58,
+   "vr": 1.0,
+   "value": 6.7
   },
   {
-   "id": "LEN",
-   "name": "LEN",
-   "price": 63.37,
-   "chg": -4.12,
+   "id": "CLX",
+   "name": "CLX",
+   "price": 104.45,
+   "chg": -4.32,
    "vr": 1.4,
-   "value": 3.4
+   "value": 3.0
+  },
+  {
+   "id": "BBY",
+   "name": "BBY",
+   "price": 91.87,
+   "chg": -4.22,
+   "vr": 0.6,
+   "value": 2.1
   }
  ],
  "volume": [
   {
-   "id": "QQQ",
-   "name": "Invesco Nasdaq 100",
-   "price": 675.75,
-   "chg": 1.25,
-   "vr": 6.6,
-   "value": 1987.7
+   "id": "SW",
+   "name": "SW",
+   "price": 38.12,
+   "chg": -0.08,
+   "vr": 3.0,
+   "value": 5.8
+  },
+  {
+   "id": "FICO",
+   "name": "FICO",
+   "price": 614.04,
+   "chg": -3.02,
+   "vr": 2.8,
+   "value": 10.8
+  },
+  {
+   "id": "SCHD",
+   "name": "Schwab 高股息",
+   "price": 34.19,
+   "chg": -0.01,
+   "vr": 2.8,
+   "value": 27.7
+  },
+  {
+   "id": "VT",
+   "name": "Vanguard 全世界",
+   "price": 149.29,
+   "chg": 0.71,
+   "vr": 2.8,
+   "value": 17.1
   },
   {
    "id": "BALL",
    "name": "BALL",
-   "price": 62.57,
-   "chg": 0.95,
-   "vr": 4.3,
-   "value": 4.2
-  },
-  {
-   "id": "NCLH",
-   "name": "NCLH",
-   "price": 19.52,
-   "chg": 7.02,
-   "vr": 3.2,
-   "value": 7.4
-  },
-  {
-   "id": "PNW",
-   "name": "PNW",
-   "price": 98.28,
-   "chg": -0.49,
-   "vr": 3.2,
-   "value": 4.4
-  },
-  {
-   "id": "SYY",
-   "name": "SYY",
-   "price": 78.67,
-   "chg": 3.72,
-   "vr": 3.0,
-   "value": 6.7
+   "price": 62.7,
+   "chg": 0.58,
+   "vr": 2.5,
+   "value": 3.3
   }
  ],
  "industries": [],
