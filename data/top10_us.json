@@ -1,22 +1,22 @@
 {
  "market": "us",
  "regime": "neutral",
- "generated_at": "2026-12-21T21:59:12",
+ "generated_at": "2026-12-22T20:17:33",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
   {
-   "id": "CBOE",
-   "name": "CBOE",
+   "id": "CPAY",
+   "name": "CPAY",
    "category": "個股-",
    "is_etf": false,
-   "score": 98.0,
-   "price": 368.0400085449219,
-   "position": 85.6,
-   "reason": "多頭排列、RSI 53.2、量增1.68倍、基本面強",
+   "score": 94.0,
+   "price": 463.6300048828125,
+   "position": 91.8,
+   "reason": "多頭排列、RSI 57.2、基本面強",
    "factors": {
     "trend": 100,
-    "momentum": 90,
-    "volume": 100,
+    "momentum": 100,
+    "volume": 60,
     "volatility": 100,
     "rel_strength": 100.0,
     "fundamental": 100.0
@@ -24,118 +24,23 @@
    "rank": 1
   },
   {
-   "id": "TKO",
-   "name": "TKO",
+   "id": "TRGP",
+   "name": "TRGP",
    "category": "個股-",
    "is_etf": false,
-   "score": 94.0,
-   "price": 220.3699951171875,
-   "position": 95.6,
-   "reason": "多頭排列、RSI 65.7、基本面強",
+   "score": 93.5,
+   "price": 312.25,
+   "position": 68.2,
+   "reason": "多頭排列、RSI 59.7、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 60,
     "volatility": 100,
-    "rel_strength": 100.0,
+    "rel_strength": 94.6,
     "fundamental": 100.0
    },
    "rank": 2
-  },
-  {
-   "id": "TDG",
-   "name": "TDG",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 93.9,
-   "price": 1279.0899658203125,
-   "position": 77.6,
-   "reason": "多頭排列、RSI 62.2、量增1.68倍、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 100,
-    "volatility": 40,
-    "rel_strength": 98.7,
-    "fundamental": 100.0
-   },
-   "rank": 3
-  },
-  {
-   "id": "DOC",
-   "name": "DOC",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 92.7,
-   "price": 20.34000015258789,
-   "position": 65.9,
-   "reason": "多頭排列、RSI 56.6、量增2.02倍、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 90,
-    "volume": 100,
-    "volatility": 100,
-    "rel_strength": 66.5,
-    "fundamental": 90.0
-   },
-   "rank": 4
-  },
-  {
-   "id": "CPAY",
-   "name": "CPAY",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 92.0,
-   "price": 458.7300109863281,
-   "position": 88.6,
-   "reason": "多頭排列、RSI 55.1、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 90,
-    "volume": 60,
-    "volatility": 100,
-    "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 5
-  },
-  {
-   "id": "DRI",
-   "name": "DRI",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 91.0,
-   "price": 241.64999389648438,
-   "position": 95.6,
-   "reason": "多頭排列、RSI 58.4、量增1.55倍",
-   "factors": {
-    "trend": 100,
-    "momentum": 90,
-    "volume": 100,
-    "volatility": 100,
-    "rel_strength": 100.0,
-    "fundamental": 65.0
-   },
-   "rank": 6
-  },
-  {
-   "id": "ROL",
-   "name": "ROL",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 91.0,
-   "price": 37.79999923706055,
-   "position": 35.7,
-   "reason": "多頭排列、RSI 54.7、量增1.93倍",
-   "factors": {
-    "trend": 100,
-    "momentum": 90,
-    "volume": 100,
-    "volatility": 100,
-    "rel_strength": 100.0,
-    "fundamental": 65.0
-   },
-   "rank": 7
   },
   {
    "id": "CASY",
@@ -143,9 +48,9 @@
    "category": "個股-",
    "is_etf": false,
    "score": 89.5,
-   "price": 757.8599853515625,
-   "position": 42.6,
-   "reason": "多頭排列、RSI 61.4、基本面強",
+   "price": 769.2349853515625,
+   "position": 45.5,
+   "reason": "多頭排列、RSI 64.3、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -154,43 +59,138 @@
     "rel_strength": 100.0,
     "fundamental": 100.0
    },
-   "rank": 8
+   "rank": 3
   },
   {
-   "id": "VOO",
-   "name": "Vanguard S&P 500",
-   "category": "市值型 ETF",
-   "is_etf": true,
-   "score": 68.9,
-   "price": 672.510009765625,
-   "position": 37.8,
-   "reason": "站上20MA、RSI 53.2、量增1.64倍",
+   "id": "CDW",
+   "name": "CDW",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 89.5,
+   "price": 182.02000427246094,
+   "position": 95.7,
+   "reason": "多頭排列、RSI 57.7、基本面強",
    "factors": {
-    "trend": 50,
+    "trend": 100,
     "momentum": 100,
-    "volume": 100,
-    "volatility": 40,
-    "rel_strength": 49.4,
-    "fundamental": 62.2
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 100.0
    },
-   "rank": 9
+   "rank": 4
+  },
+  {
+   "id": "FOX",
+   "name": "FOX",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 89.5,
+   "price": 65.19999694824219,
+   "position": 91.6,
+   "reason": "多頭排列、RSI 66.3、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 100.0
+   },
+   "rank": 5
+  },
+  {
+   "id": "FOXA",
+   "name": "FOXA",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 89.5,
+   "price": 73.01000213623047,
+   "position": 91.0,
+   "reason": "多頭排列、RSI 67.2、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 100.0
+   },
+   "rank": 6
+  },
+  {
+   "id": "TKO",
+   "name": "TKO",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 89.5,
+   "price": 223.09500122070312,
+   "position": 98.1,
+   "reason": "多頭排列、RSI 67.5、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 100.0
+   },
+   "rank": 7
+  },
+  {
+   "id": "ANET",
+   "name": "ANET",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 88.1,
+   "price": 224.7899932861328,
+   "position": 91.5,
+   "reason": "多頭排列、RSI 65.3、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 86.4,
+    "fundamental": 100.0
+   },
+   "rank": 8
   },
   {
    "id": "QQQ",
    "name": "Invesco Nasdaq 100",
    "category": "科技市值型 ETF",
    "is_etf": true,
-   "score": 68.3,
-   "price": 678.0,
-   "position": 35.8,
-   "reason": "站上20MA、RSI 56.2、量增1.86倍",
+   "score": 69.0,
+   "price": 666.4899291992188,
+   "position": 32.1,
+   "reason": "站上20MA、RSI 52.5、量增2.85倍",
    "factors": {
     "trend": 50,
     "momentum": 100,
     "volume": 100,
     "volatility": 40,
-    "rel_strength": 39.9,
-    "fundamental": 64.2
+    "rel_strength": 38.8,
+    "fundamental": 67.9
+   },
+   "rank": 9
+  },
+  {
+   "id": "VTI",
+   "name": "Vanguard 全美股",
+   "category": "市值型 ETF",
+   "is_etf": true,
+   "score": 63.6,
+   "price": 358.3999938964844,
+   "position": 34.8,
+   "reason": "站上20MA、RSI 50.8",
+   "factors": {
+    "trend": 50,
+    "momentum": 100,
+    "volume": 60,
+    "volatility": 40,
+    "rel_strength": 50.5,
+    "fundamental": 65.2
    },
    "rank": 10
   }
