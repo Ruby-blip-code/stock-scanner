@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:51:49",
+ "generated_at": "2026-12-22T23:51:54",
  "etfs": [
   {
    "market": "台股",
@@ -8,6 +8,22 @@
    "type": "海外市值型",
    "position": 7.6,
    "price": 23.58
+  },
+  {
+   "market": "美股",
+   "id": "TQQQ",
+   "name": "ProShares Nasdaq 正3",
+   "type": "槓桿型(新手避開)",
+   "position": 14.1,
+   "price": 52.08
+  },
+  {
+   "market": "美股",
+   "id": "SMH",
+   "name": "VanEck 半導體",
+   "type": "產業型",
+   "position": 16.2,
+   "price": 443.85
   },
   {
    "market": "台股",
@@ -26,14 +42,6 @@
    "price": 203.55
   },
   {
-   "market": "美股",
-   "id": "TQQQ",
-   "name": "ProShares Nasdaq 正3",
-   "type": "槓桿型(新手避開)",
-   "position": 18.9,
-   "price": 54.19
-  },
-  {
    "market": "台股",
    "id": "0056",
    "name": "元大高股息",
@@ -48,14 +56,6 @@
    "type": "高股息型",
    "position": 20.0,
    "price": 23.29
-  },
-  {
-   "market": "美股",
-   "id": "SMH",
-   "name": "VanEck 半導體",
-   "type": "產業型",
-   "position": 20.2,
-   "price": 465.93
   },
   {
    "market": "台股",
@@ -94,8 +94,8 @@
    "id": "VT",
    "name": "Vanguard 全世界",
    "type": "市值型",
-   "position": 31.0,
-   "price": 149.3
+   "position": 30.5,
+   "price": 148.8
   },
   {
    "market": "台股",
@@ -107,59 +107,59 @@
   },
   {
    "market": "美股",
+   "id": "QQQ",
+   "name": "Invesco Nasdaq 100",
+   "type": "科技市值型",
+   "position": 33.0,
+   "price": 669.19
+  },
+  {
+   "market": "美股",
    "id": "BND",
    "name": "Vanguard 總體債券",
    "type": "債券型",
-   "position": 33.0,
-   "price": 70.72
+   "position": 33.9,
+   "price": 70.74
   },
   {
    "market": "美股",
    "id": "TLT",
    "name": "iShares 20年美債",
    "type": "債券型",
-   "position": 35.9,
-   "price": 79.98
-  },
-  {
-   "market": "美股",
-   "id": "QQQ",
-   "name": "Invesco Nasdaq 100",
-   "type": "科技市值型",
-   "position": 36.1,
-   "price": 677.99
-  },
-  {
-   "market": "美股",
-   "id": "VOO",
-   "name": "Vanguard S&P 500",
-   "type": "市值型",
-   "position": 40.1,
-   "price": 672.5
+   "position": 34.7,
+   "price": 79.88
   },
   {
    "market": "美股",
    "id": "VTI",
    "name": "Vanguard 全美股",
    "type": "市值型",
-   "position": 40.3,
-   "price": 361.91
+   "position": 35.3,
+   "price": 359.13
+  },
+  {
+   "market": "美股",
+   "id": "VOO",
+   "name": "Vanguard S&P 500",
+   "type": "市值型",
+   "position": 37.1,
+   "price": 669.94
   },
   {
    "market": "美股",
    "id": "VYM",
    "name": "Vanguard 高股息",
    "type": "高股息型",
-   "position": 42.4,
-   "price": 158.55
+   "position": 43.3,
+   "price": 158.7
   },
   {
    "market": "美股",
    "id": "SCHD",
    "name": "Schwab 高股息",
    "type": "高股息型",
-   "position": 51.4,
-   "price": 34.19
+   "position": 53.1,
+   "price": 34.34
   },
   {
    "market": "台股",
