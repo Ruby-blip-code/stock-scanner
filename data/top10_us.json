@@ -1,28 +1,9 @@
 {
  "market": "us",
  "regime": "neutral",
- "generated_at": "2026-12-24T19:52:20",
+ "generated_at": "2026-12-25T19:39:44",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
-  {
-   "id": "GNRC",
-   "name": "GNRC",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 93.9,
-   "price": 240.46499633789062,
-   "position": 58.9,
-   "reason": "多頭排列、RSI 62.8、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 60,
-    "volatility": 100,
-    "rel_strength": 99.4,
-    "fundamental": 100.0
-   },
-   "rank": 1
-  },
   {
    "id": "CASY",
    "name": "CASY",
@@ -30,8 +11,8 @@
    "is_etf": false,
    "score": 89.5,
    "price": 784.0999755859375,
-   "position": 49.1,
-   "reason": "多頭排列、RSI 65.8、基本面強",
+   "position": 48.9,
+   "reason": "多頭排列、RSI 65.7、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -40,109 +21,52 @@
     "rel_strength": 100.0,
     "fundamental": 100.0
    },
-   "rank": 2
+   "rank": 1
   },
   {
    "id": "NUE",
    "name": "NUE",
    "category": "個股-",
    "is_etf": false,
-   "score": 89.5,
+   "score": 89.3,
    "price": 275.3699951171875,
-   "position": 68.9,
-   "reason": "多頭排列、RSI 61.5、基本面強",
+   "position": 68.5,
+   "reason": "多頭排列、RSI 61.4、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 100.0,
+    "rel_strength": 98.2,
     "fundamental": 100.0
    },
-   "rank": 3
-  },
-  {
-   "id": "TRGP",
-   "name": "TRGP",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.5,
-   "price": 316.62249755859375,
-   "position": 71.1,
-   "reason": "多頭排列、RSI 61.9、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 4
-  },
-  {
-   "id": "ANET",
-   "name": "ANET",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.2,
-   "price": 234.3800048828125,
-   "position": 97.9,
-   "reason": "多頭排列、RSI 69.4、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 96.7,
-    "fundamental": 100.0
-   },
-   "rank": 5
-  },
-  {
-   "id": "URI",
-   "name": "URI",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 89.0,
-   "price": 1141.3299560546875,
-   "position": 77.6,
-   "reason": "多頭排列、RSI 57.6、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 94.5,
-    "fundamental": 100.0
-   },
-   "rank": 6
+   "rank": 2
   },
   {
    "id": "AVGO",
    "name": "AVGO",
    "category": "個股-",
    "is_etf": false,
-   "score": 88.8,
+   "score": 89.2,
    "price": 398.3500061035156,
-   "position": 65.3,
+   "position": 65.1,
    "reason": "多頭排列、RSI 66.4、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 93.0,
+    "rel_strength": 96.8,
     "fundamental": 100.0
    },
-   "rank": 7
+   "rank": 3
   },
   {
    "id": "NXPI",
    "name": "NXPI",
    "category": "個股-",
    "is_etf": false,
-   "score": 88.7,
+   "score": 88.2,
    "price": 267.7099914550781,
    "position": 58.0,
    "reason": "多頭排列、RSI 54.5、基本面強",
@@ -151,8 +75,84 @@
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 91.8,
+    "rel_strength": 87.4,
     "fundamental": 100.0
+   },
+   "rank": 4
+  },
+  {
+   "id": "URI",
+   "name": "URI",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.8,
+   "price": 1141.3299560546875,
+   "position": 77.3,
+   "reason": "多頭排列、RSI 57.6、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 82.9,
+    "fundamental": 100.0
+   },
+   "rank": 5
+  },
+  {
+   "id": "GNRC",
+   "name": "GNRC",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.6,
+   "price": 240.46499633789062,
+   "position": 58.9,
+   "reason": "多頭排列、RSI 62.8、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 60,
+    "volatility": 40,
+    "rel_strength": 95.6,
+    "fundamental": 100.0
+   },
+   "rank": 6
+  },
+  {
+   "id": "MRNA",
+   "name": "MRNA",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.5,
+   "price": 250.85000610351562,
+   "position": 79.7,
+   "reason": "多頭排列、RSI 57.5、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 100.0,
+    "fundamental": 90.0
+   },
+   "rank": 7
+  },
+  {
+   "id": "HUM",
+   "name": "HUM",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.0,
+   "price": 436.2699890136719,
+   "position": 71.2,
+   "reason": "多頭排列、RSI 56.8、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 94.9,
+    "fundamental": 90.0
    },
    "rank": 8
   },
@@ -161,17 +161,17 @@
    "name": "Schwab 高股息",
    "category": "高股息型 ETF",
    "is_etf": true,
-   "score": 69.7,
+   "score": 69.4,
    "price": 34.82500076293945,
-   "position": 58.5,
+   "position": 58.3,
    "reason": "多頭排列、RSI 54.7",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 40,
-    "rel_strength": 78.7,
-    "fundamental": 41.5
+    "rel_strength": 75.1,
+    "fundamental": 41.7
    },
    "rank": 9
   },
@@ -180,17 +180,17 @@
    "name": "Vanguard 全美股",
    "category": "市值型 ETF",
    "is_etf": true,
-   "score": 67.6,
+   "score": 67.3,
    "price": 364.44000244140625,
-   "position": 46.3,
-   "reason": "站上20MA、RSI 57.0、量增2.26倍",
+   "position": 46.1,
+   "reason": "站上20MA、RSI 57.0、量增1.7倍",
    "factors": {
     "trend": 50,
     "momentum": 100,
     "volume": 100,
     "volatility": 40,
-    "rel_strength": 53.1,
-    "fundamental": 53.7
+    "rel_strength": 50.1,
+    "fundamental": 53.9
    },
    "rank": 10
   }
