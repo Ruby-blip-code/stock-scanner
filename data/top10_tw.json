@@ -1,198 +1,27 @@
 {
  "market": "tw",
  "regime": "neutral",
- "generated_at": "2026-12-22T01:41:43",
+ "generated_at": "2026-12-29T02:41:27",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
   {
-   "id": "2412",
-   "name": "中華電",
-   "category": "個股-通信網路業",
+   "id": "1434",
+   "name": "福懋",
+   "category": "個股-紡織纖維",
    "is_etf": false,
-   "score": 78.5,
-   "price": 172.5,
-   "position": 98.0,
-   "reason": "多頭排列、RSI 65.3、基本面強",
+   "score": 33.3,
+   "price": 15.1,
+   "position": 1.7,
+   "reason": "RSI 35.9",
    "factors": {
-    "trend": 100,
-    "momentum": 100,
+    "trend": 0,
+    "momentum": 30,
     "volume": 30,
     "volatility": 40,
-    "rel_strength": 100.0,
-    "fundamental": 75.0
+    "rel_strength": 58.4,
+    "fundamental": 65.0
    },
    "rank": 1
-  },
-  {
-   "id": "3029",
-   "name": "零壹",
-   "category": "個股-資訊服務業",
-   "is_etf": false,
-   "score": 78.0,
-   "price": 173.0,
-   "position": 99.7,
-   "reason": "多頭排列、RSI 73.6、量增3.95倍、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 65,
-    "volume": 40,
-    "volatility": 40,
-    "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 2
-  },
-  {
-   "id": "3033",
-   "name": "威健",
-   "category": "個股-電子工業",
-   "is_etf": false,
-   "score": 72.5,
-   "price": 35.5,
-   "position": 19.0,
-   "reason": "站上20MA、RSI 50.0、基本面強",
-   "factors": {
-    "trend": 50,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 55.0,
-    "fundamental": 100.0
-   },
-   "rank": 3
-  },
-  {
-   "id": "2634",
-   "name": "漢翔",
-   "category": "個股-航運業",
-   "is_etf": false,
-   "score": 69.5,
-   "price": 57.8,
-   "position": 52.3,
-   "reason": "站上20MA、RSI 66.0、量增5.2倍、基本面強",
-   "factors": {
-    "trend": 50,
-    "momentum": 100,
-    "volume": 40,
-    "volatility": 40,
-    "rel_strength": 69.9,
-    "fundamental": 100.0
-   },
-   "rank": 4
-  },
-  {
-   "id": "2023",
-   "name": "燁輝",
-   "category": "個股-鋼鐵工業",
-   "is_etf": false,
-   "score": 67.5,
-   "price": 13.85,
-   "position": 56.3,
-   "reason": "站上20MA、RSI 49.2、基本面強",
-   "factors": {
-    "trend": 50,
-    "momentum": 65,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 95.5,
-    "fundamental": 90.0
-   },
-   "rank": 5
-  },
-  {
-   "id": "7823",
-   "name": "奧義賽博-KY創",
-   "category": "個股-創新板股票",
-   "is_etf": false,
-   "score": 66.5,
-   "price": 121.0,
-   "position": 81.5,
-   "reason": "多頭排列、RSI 78.7",
-   "factors": {
-    "trend": 100,
-    "momentum": 65,
-    "volume": 30,
-    "volatility": 40,
-    "rel_strength": 100.0,
-    "fundamental": 50.0
-   },
-   "rank": 6
-  },
-  {
-   "id": "6282",
-   "name": "康舒",
-   "category": "個股-電子零組件業",
-   "is_etf": false,
-   "score": 65.6,
-   "price": 34.35,
-   "position": 8.7,
-   "reason": "站上20MA、RSI 52.2",
-   "factors": {
-    "trend": 50,
-    "momentum": 100,
-    "volume": 60,
-    "volatility": 100,
-    "rel_strength": 40.6,
-    "fundamental": 50.0
-   },
-   "rank": 7
-  },
-  {
-   "id": "2472",
-   "name": "立隆電",
-   "category": "個股-電子工業",
-   "is_etf": false,
-   "score": 60.3,
-   "price": 141.0,
-   "position": 17.3,
-   "reason": "站上20MA、RSI 47.1、基本面強",
-   "factors": {
-    "trend": 50,
-    "momentum": 65,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 2.9,
-    "fundamental": 100.0
-   },
-   "rank": 8
-  },
-  {
-   "id": "00924",
-   "name": "復華S&P500成長",
-   "category": "個股-ETF",
-   "is_etf": false,
-   "score": 58.6,
-   "price": 31.87,
-   "position": 39.1,
-   "reason": "站上20MA、RSI 56.3",
-   "factors": {
-    "trend": 50,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 40,
-    "rel_strength": 76.4,
-    "fundamental": 50.0
-   },
-   "rank": 9
-  },
-  {
-   "id": "00964",
-   "name": "中信亞太高股息",
-   "category": "個股-ETF",
-   "is_etf": false,
-   "score": 57.6,
-   "price": 13.07,
-   "position": 21.7,
-   "reason": "站上20MA、RSI 47.1、量增5.13倍",
-   "factors": {
-    "trend": 50,
-    "momentum": 65,
-    "volume": 40,
-    "volatility": 100,
-    "rel_strength": 61.2,
-    "fundamental": 50.0
-   },
-   "rank": 10
   }
  ]
 }
