@@ -1,130 +1,130 @@
 {
  "regime": "neutral",
- "generated_at": "2026-12-28T13:30:01",
+ "generated_at": "2026-12-29T21:06:38",
  "gainers": [
   {
-   "id": "BE",
-   "name": "BE",
-   "price": 213.98,
-   "chg": 0.73,
-   "vr": 1.3,
-   "value": 7.3
+   "id": "MRNA",
+   "name": "MRNA",
+   "price": 250.97,
+   "chg": 6.88,
+   "vr": 0.7,
+   "value": 19.3
   },
   {
-   "id": "NRG",
-   "name": "NRG",
-   "price": 110.15,
-   "chg": 0.64,
-   "vr": 0.8,
-   "value": 0.6
+   "id": "OKTA",
+   "name": "OKTA",
+   "price": 242.62,
+   "chg": 5.04,
+   "vr": 0.6,
+   "value": 5.9
   },
   {
-   "id": "RKT",
-   "name": "RKT",
-   "price": 15.74,
-   "chg": 0.64,
-   "vr": 0.8,
-   "value": 1.4
+   "id": "AKAM",
+   "name": "AKAM",
+   "price": 122.0,
+   "chg": 4.02,
+   "vr": 0.6,
+   "value": 4.1
   },
   {
-   "id": "P",
-   "name": "P",
-   "price": 141.54,
-   "chg": 0.6,
-   "vr": 1.1,
-   "value": 0.9
+   "id": "VLO",
+   "name": "VLO",
+   "price": 377.76,
+   "chg": 3.19,
+   "vr": 0.6,
+   "value": 6.7
   },
   {
-   "id": "CARR",
-   "name": "CARR",
-   "price": 51.28,
-   "chg": 0.58,
-   "vr": 1.0,
-   "value": 0.8
+   "id": "PSX",
+   "name": "PSX",
+   "price": 261.89,
+   "chg": 3.12,
+   "vr": 0.4,
+   "value": 3.8
   }
  ],
  "losers": [
   {
-   "id": "ZTS",
-   "name": "ZTS",
-   "price": 83.94,
-   "chg": -0.49,
+   "id": "MU",
+   "name": "MU",
+   "price": 712.35,
+   "chg": -4.54,
+   "vr": 1.0,
+   "value": 280.5
+  },
+  {
+   "id": "RDDT",
+   "name": "RDDT",
+   "price": 107.69,
+   "chg": -3.92,
+   "vr": 1.4,
+   "value": 6.5
+  },
+  {
+   "id": "TER",
+   "name": "TER",
+   "price": 220.38,
+   "chg": -3.37,
    "vr": 0.6,
-   "value": 0.5
+   "value": 4.4
   },
   {
-   "id": "ACN",
-   "name": "ACN",
-   "price": 224.72,
-   "chg": -0.46,
-   "vr": 0.7,
-   "value": 1.9
+   "id": "UBER",
+   "name": "UBER",
+   "price": 58.88,
+   "chg": -3.25,
+   "vr": 1.5,
+   "value": 19.8
   },
   {
-   "id": "PCG",
-   "name": "PCG",
-   "price": 14.96,
-   "chg": -0.33,
-   "vr": 1.1,
-   "value": 0.9
-  },
-  {
-   "id": "BBY",
-   "name": "BBY",
-   "price": 92.36,
-   "chg": -0.32,
-   "vr": 1.2,
+   "id": "PODD",
+   "name": "PODD",
+   "price": 139.44,
+   "chg": -3.07,
+   "vr": 0.4,
    "value": 0.7
-  },
-  {
-   "id": "NOC",
-   "name": "NOC",
-   "price": 580.51,
-   "chg": -0.3,
-   "vr": 1.2,
-   "value": 1.1
   }
  ],
  "volume": [
   {
+   "id": "TPR",
+   "name": "TPR",
+   "price": 133.82,
+   "chg": 2.28,
+   "vr": 1.9,
+   "value": 7.2
+  },
+  {
+   "id": "CBOE",
+   "name": "CBOE",
+   "price": 379.84,
+   "chg": 1.16,
+   "vr": 1.8,
+   "value": 6.0
+  },
+  {
+   "id": "DG",
+   "name": "DG",
+   "price": 143.96,
+   "chg": -0.32,
+   "vr": 1.8,
+   "value": 7.4
+  },
+  {
    "id": "VTI",
    "name": "Vanguard 全美股",
-   "price": 364.44,
-   "chg": -0.08,
-   "vr": 8.0,
-   "value": 23.6
+   "price": 362.76,
+   "chg": -0.34,
+   "vr": 1.7,
+   "value": 25.1
   },
   {
    "id": "GNRC",
    "name": "GNRC",
-   "price": 240.46,
-   "chg": 0.38,
-   "vr": 5.3,
-   "value": 2.2
-  },
-  {
-   "id": "HOOD",
-   "name": "HOOD",
-   "price": 76.62,
-   "chg": -0.03,
-   "vr": 3.8,
-   "value": 10.9
-  },
-  {
-   "id": "TPR",
-   "name": "TPR",
-   "price": 129.98,
-   "chg": 0.08,
-   "vr": 3.6,
-   "value": 2.5
-  },
-  {
-   "id": "STX",
-   "name": "STX",
-   "price": 601.27,
-   "chg": 0.04,
-   "vr": 3.4,
-   "value": 15.5
+   "price": 239.18,
+   "chg": -1.25,
+   "vr": 1.5,
+   "value": 3.1
   }
  ],
  "industries": [],
