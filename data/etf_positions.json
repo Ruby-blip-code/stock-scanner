@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T00:29:18",
+ "generated_at": "2026-12-31T12:32:40",
  "etfs": [
   {
    "market": "台股",
    "id": "00662",
    "name": "富邦NASDAQ",
    "type": "海外市值型",
-   "position": 9.0,
-   "price": 23.65
+   "position": 8.6,
+   "price": 23.41
   },
   {
    "market": "美股",
@@ -30,64 +30,64 @@
    "id": "00891",
    "name": "中信關鍵半導體",
    "type": "產業型",
-   "position": 17.9,
-   "price": 27.75
+   "position": 17.6,
+   "price": 27.72
   },
   {
    "market": "台股",
    "id": "006208",
    "name": "富邦台50",
    "type": "市值型",
-   "position": 20.2,
-   "price": 205.9
-  },
-  {
-   "market": "台股",
-   "id": "00929",
-   "name": "復華台灣科技優息",
-   "type": "高股息型",
-   "position": 20.2,
-   "price": 23.35
+   "position": 18.6,
+   "price": 204.15
   },
   {
    "market": "台股",
    "id": "0056",
    "name": "元大高股息",
    "type": "高股息型",
-   "position": 21.6,
-   "price": 45.76
+   "position": 20.2,
+   "price": 45.46
+  },
+  {
+   "market": "台股",
+   "id": "00929",
+   "name": "復華台灣科技優息",
+   "type": "高股息型",
+   "position": 21.0,
+   "price": 23.41
   },
   {
    "market": "台股",
    "id": "00919",
    "name": "群益台灣精選高息",
    "type": "高股息型",
-   "position": 23.1,
-   "price": 26.37
-  },
-  {
-   "market": "台股",
-   "id": "00878",
-   "name": "國泰永續高股息",
-   "type": "高股息型",
-   "position": 24.4,
-   "price": 28.42
+   "position": 21.6,
+   "price": 26.2
   },
   {
    "market": "台股",
    "id": "00893",
    "name": "國泰智能電動車",
    "type": "產業型",
-   "position": 24.4,
-   "price": 39.25
+   "position": 22.7,
+   "price": 38.9
+  },
+  {
+   "market": "台股",
+   "id": "00878",
+   "name": "國泰永續高股息",
+   "type": "高股息型",
+   "position": 23.9,
+   "price": 28.35
   },
   {
    "market": "台股",
    "id": "0050",
    "name": "元大台灣50",
    "type": "市值型",
-   "position": 27.9,
-   "price": 91.5
+   "position": 26.5,
+   "price": 90.9
   },
   {
    "market": "美股",
@@ -126,8 +126,8 @@
    "id": "00631L",
    "name": "元大台灣50正2",
    "type": "槓桿型(新手避開)",
-   "position": 33.3,
-   "price": 24.69
+   "position": 32.9,
+   "price": 24.22
   },
   {
    "market": "美股",
@@ -155,11 +155,11 @@
   },
   {
    "market": "台股",
-   "id": "00632R",
-   "name": "元大台灣50反1",
-   "type": "反向型(新手避開)",
-   "position": 56.3,
-   "price": 11.08
+   "id": "00757",
+   "name": "統一FANG+",
+   "type": "海外主題型",
+   "position": 53.7,
+   "price": 135.6
   },
   {
    "market": "美股",
@@ -171,11 +171,11 @@
   },
   {
    "market": "台股",
-   "id": "00757",
-   "name": "統一FANG+",
-   "type": "海外主題型",
-   "position": 59.6,
-   "price": 137.6
+   "id": "00632R",
+   "name": "元大台灣50反1",
+   "type": "反向型(新手避開)",
+   "position": 57.5,
+   "price": 11.15
   }
  ]
 }
