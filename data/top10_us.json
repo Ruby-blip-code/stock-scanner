@@ -1,56 +1,18 @@
 {
  "market": "us",
  "regime": "neutral",
- "generated_at": "2026-12-31T20:49:50",
+ "generated_at": "2027-01-01T21:13:09",
  "note": "技術面+基本面觀察清單，非投資建議；盤中價格仍會變動，下單前請再確認。",
  "top10": [
-  {
-   "id": "NUE",
-   "name": "NUE",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 88.1,
-   "price": 273.3599853515625,
-   "position": 62.6,
-   "reason": "多頭排列、RSI 56.6、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 30,
-    "volatility": 100,
-    "rel_strength": 86.0,
-    "fundamental": 100.0
-   },
-   "rank": 1
-  },
-  {
-   "id": "CBOE",
-   "name": "CBOE",
-   "category": "個股-",
-   "is_etf": false,
-   "score": 88.0,
-   "price": 384.6700134277344,
-   "position": 94.4,
-   "reason": "多頭排列、RSI 64.0、基本面強",
-   "factors": {
-    "trend": 100,
-    "momentum": 100,
-    "volume": 60,
-    "volatility": 40,
-    "rel_strength": 100.0,
-    "fundamental": 100.0
-   },
-   "rank": 2
-  },
   {
    "id": "MRNA",
    "name": "MRNA",
    "category": "個股-",
    "is_etf": false,
    "score": 87.5,
-   "price": 254.72000122070312,
+   "price": 255.19000244140625,
    "position": 81.0,
-   "reason": "多頭排列、RSI 56.7、基本面強",
+   "reason": "多頭排列、RSI 56.9、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -59,24 +21,62 @@
     "rel_strength": 100.0,
     "fundamental": 90.0
    },
-   "rank": 3
+   "rank": 1
+  },
+  {
+   "id": "NXPI",
+   "name": "NXPI",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 87.1,
+   "price": 261.7799987792969,
+   "position": 49.9,
+   "reason": "多頭排列、RSI 50.4、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 90,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 96.5,
+    "fundamental": 100.0
+   },
+   "rank": 2
   },
   {
    "id": "AVGO",
    "name": "AVGO",
    "category": "個股-",
    "is_etf": false,
-   "score": 86.7,
-   "price": 387.1099853515625,
-   "position": 53.7,
-   "reason": "多頭排列、RSI 59.3、基本面強",
+   "score": 86.9,
+   "price": 386.7099914550781,
+   "position": 53.0,
+   "reason": "多頭排列、RSI 59.1、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 71.8,
+    "rel_strength": 74.4,
     "fundamental": 100.0
+   },
+   "rank": 3
+  },
+  {
+   "id": "CRWD",
+   "name": "CRWD",
+   "category": "個股-",
+   "is_etf": false,
+   "score": 84.6,
+   "price": 269.5,
+   "position": 77.8,
+   "reason": "多頭排列、RSI 62.3、基本面強",
+   "factors": {
+    "trend": 100,
+    "momentum": 100,
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 71.0,
+    "fundamental": 90.0
    },
    "rank": 4
   },
@@ -85,48 +85,48 @@
    "name": "OKTA",
    "category": "個股-",
    "is_etf": false,
-   "score": 84.4,
-   "price": 249.13999938964844,
-   "position": 90.8,
-   "reason": "多頭排列、RSI 66.3、基本面強",
+   "score": 84.5,
+   "price": 248.90499877929688,
+   "position": 90.0,
+   "reason": "多頭排列、RSI 66.1、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 98.7,
+    "rel_strength": 100.0,
     "fundamental": 75.0
    },
    "rank": 5
   },
   {
-   "id": "JBL",
-   "name": "JBL",
+   "id": "HSY",
+   "name": "HSY",
    "category": "個股-",
    "is_etf": false,
-   "score": 84.0,
-   "price": 285.3699951171875,
-   "position": 23.2,
-   "reason": "多頭排列、RSI 55.1、基本面強",
+   "score": 83.9,
+   "price": 176.35000610351562,
+   "position": 41.5,
+   "reason": "多頭排列、RSI 52.5、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
     "volume": 30,
     "volatility": 100,
-    "rel_strength": 44.6,
-    "fundamental": 100.0
+    "rel_strength": 94.4,
+    "fundamental": 75.0
    },
    "rank": 6
   },
   {
-   "id": "AJG",
-   "name": "AJG",
+   "id": "CBOE",
+   "name": "CBOE",
    "category": "個股-",
    "is_etf": false,
    "score": 83.5,
-   "price": 284.0950012207031,
-   "position": 89.6,
-   "reason": "多頭排列、RSI 53.8、基本面強",
+   "price": 385.1700134277344,
+   "position": 94.3,
+   "reason": "多頭排列、RSI 64.3、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -143,9 +143,9 @@
    "category": "個股-",
    "is_etf": false,
    "score": 83.5,
-   "price": 186.77999877929688,
+   "price": 187.16000366210938,
    "position": 95.8,
-   "reason": "多頭排列、RSI 59.7、基本面強",
+   "reason": "多頭排列、RSI 60.1、基本面強",
    "factors": {
     "trend": 100,
     "momentum": 100,
@@ -161,36 +161,36 @@
    "name": "Vanguard 全美股",
    "category": "市值型 ETF",
    "is_etf": true,
-   "score": 62.8,
-   "price": 356.0299987792969,
-   "position": 32.3,
-   "reason": "站上20MA、RSI 47.5、量增1.54倍",
+   "score": 63.2,
+   "price": 356.3500061035156,
+   "position": 32.2,
+   "reason": "站上20MA、RSI 47.9、量增2.43倍",
    "factors": {
     "trend": 50,
     "momentum": 65,
     "volume": 100,
     "volatility": 40,
-    "rel_strength": 47.2,
-    "fundamental": 67.7
+    "rel_strength": 51.7,
+    "fundamental": 67.8
    },
    "rank": 9
   },
   {
-   "id": "VOO",
-   "name": "Vanguard S&P 500",
-   "category": "市值型 ETF",
+   "id": "QQQ",
+   "name": "Invesco Nasdaq 100",
+   "category": "科技市值型 ETF",
    "is_etf": true,
-   "score": 62.7,
-   "price": 664.1400146484375,
-   "position": 32.3,
-   "reason": "站上20MA、RSI 47.7、量增1.77倍",
+   "score": 57.8,
+   "price": 662.469970703125,
+   "position": 29.1,
+   "reason": "站上20MA、RSI 49.2、基本面強",
    "factors": {
     "trend": 50,
     "momentum": 65,
-    "volume": 100,
-    "volatility": 40,
-    "rel_strength": 46.4,
-    "fundamental": 67.7
+    "volume": 30,
+    "volatility": 100,
+    "rel_strength": 36.1,
+    "fundamental": 70.9
    },
    "rank": 10
   }

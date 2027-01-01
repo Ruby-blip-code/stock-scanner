@@ -1,130 +1,130 @@
 {
  "regime": "neutral",
- "generated_at": "2026-12-31T20:49:50",
+ "generated_at": "2027-01-01T21:13:09",
  "gainers": [
   {
-   "id": "FCX",
-   "name": "FCX",
-   "price": 56.51,
-   "chg": 12.96,
-   "vr": 2.9,
-   "value": 19.8
+   "id": "AZO",
+   "name": "AZO",
+   "price": 3026.19,
+   "chg": 0.12,
+   "vr": 0.3,
+   "value": 2.1
   },
   {
-   "id": "CHRW",
-   "name": "CHRW",
-   "price": 151.04,
-   "chg": 3.86,
-   "vr": 0.7,
-   "value": 2.0
-  },
-  {
-   "id": "BG",
-   "name": "BG",
-   "price": 91.0,
-   "chg": 3.56,
-   "vr": 0.6,
-   "value": 0.7
-  },
-  {
-   "id": "HAS",
-   "name": "HAS",
-   "price": 106.11,
-   "chg": 2.13,
+   "id": "CDW",
+   "name": "CDW",
+   "price": 187.16,
+   "chg": 0.11,
    "vr": 0.4,
-   "value": 1.1
+   "value": 0.8
   },
   {
-   "id": "ALB",
-   "name": "ALB",
-   "price": 81.11,
-   "chg": 1.95,
-   "vr": 0.6,
-   "value": 1.0
+   "id": "T",
+   "name": "T",
+   "price": 24.3,
+   "chg": 0.1,
+   "vr": 0.4,
+   "value": 3.8
+  },
+  {
+   "id": "FITB",
+   "name": "FITB",
+   "price": 45.8,
+   "chg": 0.09,
+   "vr": 0.5,
+   "value": 1.5
+  },
+  {
+   "id": "LNG",
+   "name": "LNG",
+   "price": 312.05,
+   "chg": 0.09,
+   "vr": 0.2,
+   "value": 2.9
   }
  ],
  "losers": [
   {
-   "id": "NCLH",
-   "name": "NCLH",
-   "price": 17.05,
-   "chg": -5.12,
-   "vr": 1.3,
-   "value": 3.4
+   "id": "PCG",
+   "name": "PCG",
+   "price": 14.47,
+   "chg": -0.17,
+   "vr": 0.4,
+   "value": 1.6
   },
   {
-   "id": "CCL",
-   "name": "CCL",
-   "price": 28.96,
-   "chg": -4.2,
-   "vr": 0.6,
-   "value": 3.4
+   "id": "AAPL",
+   "name": "AAPL",
+   "price": 336.84,
+   "chg": -0.15,
+   "vr": 0.7,
+   "value": 89.6
   },
   {
-   "id": "CARR",
-   "name": "CARR",
-   "price": 47.35,
-   "chg": -4.15,
-   "vr": 0.9,
-   "value": 3.3
+   "id": "XOM",
+   "name": "XOM",
+   "price": 163.52,
+   "chg": -0.13,
+   "vr": 0.7,
+   "value": 14.9
   },
   {
-   "id": "LII",
-   "name": "LII",
-   "price": 330.01,
-   "chg": -4.05,
+   "id": "GD",
+   "name": "GD",
+   "price": 380.33,
+   "chg": -0.13,
    "vr": 0.5,
-   "value": 1.1
+   "value": 2.1
   },
   {
-   "id": "UAL",
-   "name": "UAL",
-   "price": 105.64,
-   "chg": -3.91,
-   "vr": 0.8,
-   "value": 2.9
+   "id": "VT",
+   "name": "Vanguard 全世界",
+   "price": 148.01,
+   "chg": -0.11,
+   "vr": 0.9,
+   "value": 5.5
   }
  ],
  "volume": [
   {
    "id": "FCX",
    "name": "FCX",
-   "price": 56.51,
-   "chg": 12.96,
+   "price": 56.28,
+   "chg": -0.04,
    "vr": 2.9,
-   "value": 19.8
+   "value": 21.7
   },
   {
-   "id": "QQQ",
-   "name": "Invesco Nasdaq 100",
-   "price": 661.71,
-   "chg": -1.18,
-   "vr": 2.1,
-   "value": 587.0
-  },
-  {
-   "id": "VYM",
-   "name": "Vanguard 高股息",
-   "price": 158.63,
-   "chg": -0.86,
-   "vr": 2.1,
-   "value": 4.7
+   "id": "VTI",
+   "name": "Vanguard 全美股",
+   "price": 356.35,
+   "chg": -0.01,
+   "vr": 2.4,
+   "value": 36.7
   },
   {
    "id": "TLT",
    "name": "iShares 20年美債",
-   "price": 77.88,
-   "chg": -1.63,
-   "vr": 2.0,
-   "value": 47.9
+   "price": 77.81,
+   "chg": 0.03,
+   "vr": 1.5,
+   "value": 37.4
   },
   {
-   "id": "TQQQ",
-   "name": "ProShares Nasdaq 正3",
-   "price": 49.88,
-   "chg": -3.75,
-   "vr": 2.0,
-   "value": 82.3
+   "id": "BND",
+   "name": "Vanguard 總體債券",
+   "price": 70.08,
+   "chg": -0.03,
+   "vr": 1.1,
+   "value": 10.2
+  },
+  {
+   "id": "CNP",
+   "name": "CNP",
+   "price": 39.55,
+   "chg": -0.05,
+   "vr": 1.1,
+   "value": 2.7
   }
  ],
  "industries": [],
